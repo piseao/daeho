@@ -17,7 +17,7 @@ console.log('PASS: related/list consistency, empty filters, category rename and 
 const {magazineHome}=await import('../editorial/magazine-home.mjs');
 const current=JSON.parse(await readFile(new URL('../content/editorial.json',import.meta.url)));
 const fresh=structuredClone(current.posts.find(p=>p.photoCredit));
-fresh.slug='future-recommended-column';fresh.title='새 추천 칼럼';fresh.date='2026-11-21';fresh.published=true;fresh.featured=true;
+fresh.slug='future-recommended-column';fresh.title='새 추천 칼럼';fresh.date=new Date(Math.max(...current.posts.map(p=>Date.parse(p.date)))+86400000).toISOString().slice(0,10);fresh.published=true;fresh.featured=true;
 current.posts.unshift(fresh);
 const output=magazineHome(current);
 const recommended=output.split('<h2>추천 칼럼</h2>')[1].split('<h2>최신 칼럼</h2>')[0];

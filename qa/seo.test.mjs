@@ -25,3 +25,15 @@ for(const slug of ['church-archive-is-ministry','church-homepage-and-social-medi
 }
 const bad=structuredClone(d);bad.posts[0].relatedLinks=[{label:'bad',url:'javascript:alert(1)'}];assert.ok(validate(bad).length);
 console.log(`PASS: ${pages} pages; ${links} internal resources; unique titles, canonical, headings, verification, JSON-LD, dates and guide links`);
+
+const {digitalMissionDefinition}=await import('../editorial/digital-mission.mjs');
+const guide=files['digital-mission/index.html'];
+assert.ok(guide.includes('id="what-is-digital-mission"'));
+assert.ok(guide.includes('디지털 선교는 뭐야?'));
+assert.ok(guide.includes(digitalMissionDefinition));
+const guideGraph=[...guide.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].flatMap(m=>JSON.parse(m[1])['@graph']??[]);
+const term=guideGraph.find(n=>n['@type']==='DefinedTerm');
+assert.equal(term.description,digitalMissionDefinition);
+assert.ok(guideGraph.find(n=>n['@type']==='WebPage').about.some(n=>n['@id']===term['@id']));
+assert.ok(files['sitemap.xml'].includes('<loc>https://sodonotfear.com/digital-mission/</loc><lastmod>2026-11-23</lastmod>'));
+console.log('PASS: digital mission question, visible definition and linked topic schema agree; actual guide modification date in sitemap');
