@@ -28,5 +28,5 @@ assert.ok(grid.includes('src="'+fresh.image+'"'));
 fresh.featured=true;assert.ok(newestGrid(magazineHome(current)).includes('/stories/'+fresh.slug+'/'));
 fresh.published=false;assert.ok(!magazineHome(current).includes('/stories/'+fresh.slug+'/'));
 const original=JSON.parse(await readFile(new URL('../content/editorial.json',import.meta.url)));
-for(const p of original.posts.filter(p=>p.published&&p.date==='2026-11-23'))assert.ok(newestGrid(magazineHome(original)).includes('/stories/'+p.slug+'/'));
-console.log('PASS: latest-first photo cards; new public posts appear without featured, attribution or manual reordering; private posts excluded; all 11 new columns linked');
+for(const p of [...columnPosts(original)].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,12))assert.ok(newestGrid(magazineHome(original)).includes('/stories/'+p.slug+'/'));
+console.log('PASS: latest-first photo cards; new public posts appear without featured, attribution or manual reordering; private posts excluded; all current latest columns linked');
