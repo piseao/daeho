@@ -11,6 +11,7 @@ const before=structuredClone(d),after=structuredClone(d);
 after.posts.unshift({...after.posts[0],slug:'user-next-article-check',title:'직접 작성한 새 글',image:'/assets/uploads/next.webp',photoCredit:undefined});
 const base='a'.repeat(40);let tree;
 const api=async(path,args={})=>{
+ if(path.startsWith('contents/jobs/sitemap.xml'))return {content:Buffer.from('<urlset><url><loc>https://sodonotfear.com/jobs/</loc></url></urlset>').toString('base64')};
  if(path==='git/ref/heads/main')return {object:{sha:base}};
  if(path==='git/commits/'+base)return {tree:{sha:'existing-assets-tree'}};
  if(path==='git/blobs')return {sha:'new-image'};

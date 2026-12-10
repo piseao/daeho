@@ -1,0 +1,3 @@
+import {validID} from './model.mjs';
+const form=document.querySelector('#job-report'),status=document.querySelector('#report-status'),id=new URLSearchParams(location.search).get('job');if(validID(id))form.elements.job.value=id;
+form.addEventListener('submit',e=>{e.preventDefault();const d=Object.fromEntries(new FormData(form));if(!validID(d.job)){status.textContent='상세 페이지에 표시된 공고 ID를 확인하세요.';return;}const body=`[SDNF-JOB] ${d.job}\n종류: ${d.kind}\n공고: https://sodonotfear.com/jobs/${d.job}/\n\n${d.note}\n\n공개 제보이며 지원 서류·개인 연락처를 포함하지 않았는지 등록 전에 확인하세요.`;location.href='https://github.com/piseao/daeho/issues/new?'+new URLSearchParams({title:`[청빙 제보] ${d.kind} · ${d.job}`,body,labels:'청빙-제보'});});

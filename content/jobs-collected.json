@@ -1,0 +1,3215 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-10T02:34:07+00:00",
+  "records": [
+    {
+      "title": "[서울연회] 노원지방 송천교회에서 함께하실 부목사님, 풀타임 전도사님, 파트타임 전도사님을 모십니다.",
+      "church": "송천교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "미확인",
+      "district": "",
+      "roles": [
+        "부목사",
+        "전도사"
+      ],
+      "workTypes": [
+        "파트타임",
+        "전임"
+      ],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-10-06",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "송천교회 · 미확인 · 미확인 · 부목사 · 전도사 · 파트타임 · 전임",
+      "evidence": {
+        "church": {
+          "value": "송천교회",
+          "text": "송천교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "부목사",
+            "전도사"
+          ],
+          "text": "[서울연회] 노원지방 송천교회에서 함께하실 부목사님, 풀타임 전도사님, 파트타임 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "workTypes": {
+          "value": [
+            "파트타임",
+            "전임"
+          ],
+          "text": "[서울연회] 노원지방 송천교회에서 함께하실 부목사님, 풀타임 전도사님, 파트타임 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시",
+        "지역 미명시",
+        "복수 직책·근무 형태의 개별 조건은 원문 확인 필요"
+      ],
+      "bodyHash": "d8c34bf9ac844922e3c1a6d48e79ab7f7952ebe4a4be99cca800e97996656e9b",
+      "reviewRequired": true,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9609/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9609/artclView.do",
+      "id": "uhs-theology-0c87b33aa252cb8e",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-10-06",
+      "currentPostedAt": "2026-10-06",
+      "repostedAt": null
+    },
+    {
+      "title": "평창제일교회 사역자청빙 공고",
+      "church": "평창제일교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "미확인",
+      "district": "",
+      "roles": [],
+      "workTypes": [],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-10-08",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "평창제일교회 · 미확인 · 미확인",
+      "evidence": {
+        "church": {
+          "value": "평창제일교회",
+          "text": "평창제일교회",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시",
+        "지역 미명시",
+        "직책 미명시"
+      ],
+      "bodyHash": "aab5a3eea0c1fd5a02c93cd3cef846bde75d5622a72765f32c91b86980972d1a",
+      "reviewRequired": true,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9615/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9615/artclView.do",
+      "id": "uhs-theology-1692d6d36a642b3c",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-10-08",
+      "currentPostedAt": "2026-10-08",
+      "repostedAt": null
+    },
+    {
+      "title": "서울 은평지방 신사동교회 에서 전도사님을 모십니다.",
+      "church": "신사동교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "서울",
+      "district": "은평구",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-11-30",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "신사동교회 · 서울 · 미확인 · 전도사",
+      "evidence": {
+        "region": {
+          "value": "서울",
+          "text": "서울 은평구 증산로19길 17* 담당부서 : 중,고등부 및 찬양 인도 담당 1명 / 업무량이 과중하지 않습니다.* 다양한 행사보다는, 말씀과 예배를 중심으로 하는 교회입니다.2. 지원자격- 감리교계통 신학교 학부 3학년 이상 혹은 대학원생3. 사역 시 서울 은평지방 신사동교회 에서 전도사님을 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "district": {
+          "value": "은평구",
+          "text": "서울 은평구 증산로19길 17* 담당부서 : 중,고등부 및 찬양 인도 담당 1명 / 업무량이 과중하지 않습니다.* 다양한 행사보다는, 말씀과 예배를 중심으로 하는 교회입니다.2. 지원자격- 감리교계통 신학교 학부 3학년 이상 혹은 대학원생3. 사역 시 서울 은평지방 신사동교회 에서 전도사님을 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "신사동교회",
+          "text": "신사동교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "서울 은평지방 신사동교회 에서 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시"
+      ],
+      "bodyHash": "b26bca1566861e6d975c895e68948a958eecf16959dd9cea6a300922f371fe99",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9699/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9699/artclView.do",
+      "id": "uhs-theology-21fc7631777b6f57",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:55:49+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "title",
+            "roles"
+          ]
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-11-30",
+      "currentPostedAt": "2026-11-30",
+      "repostedAt": null
+    },
+    {
+      "title": "[동부/춘천서] 세움교회에서 함께 동역할 교육전도사님 또는 전임(수련)전도사님을 모십니다.",
+      "church": "세움교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "강원",
+      "district": "춘천시",
+      "roles": [
+        "교육전도사",
+        "전도사"
+      ],
+      "workTypes": [
+        "전임"
+      ],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-11-26",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "세움교회 · 강원 · 미확인 · 교육전도사 · 전도사 · 전임",
+      "evidence": {
+        "region": {
+          "value": "강원",
+          "text": "강원특별자치도 춘천시 소양로 163번길 10 세움교회*홈페이지 : www.seumch.kr 1. 사역 (교육전도사 또는 전임(수련)전도사: 1명) *교육전도사- 토요일(예배 준비), 주일(담당 사역)- 교회학교(부서는 면접시 협의) *전임(수련)전도사 [동부/춘천서] 세움교회에서 함께 동역할 교육전도사님 또는 전임(수련)",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "district": {
+          "value": "춘천시",
+          "text": "강원특별자치도 춘천시 소양로 163번길 10 세움교회*홈페이지 : www.seumch.kr 1. 사역 (교육전도사 또는 전임(수련)전도사: 1명) *교육전도사- 토요일(예배 준비), 주일(담당 사역)- 교회학교(부서는 면접시 협의) *전임(수련)전도사 [동부/춘천서] 세움교회에서 함께 동역할 교육전도사님 또는 전임(수련)",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "세움교회",
+          "text": "세움교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "교육전도사",
+            "전도사"
+          ],
+          "text": "[동부/춘천서] 세움교회에서 함께 동역할 교육전도사님 또는 전임(수련)전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "workTypes": {
+          "value": [
+            "전임"
+          ],
+          "text": "[동부/춘천서] 세움교회에서 함께 동역할 교육전도사님 또는 전임(수련)전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시"
+      ],
+      "bodyHash": "1de94709b89fd9c2cd66e54ffdfed2b071d17732e8125420457d3665c5cc3a75",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9697/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9697/artclView.do",
+      "id": "uhs-theology-2269a2dfd5737b5d",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-11-26",
+      "currentPostedAt": "2026-11-26",
+      "repostedAt": null
+    },
+    {
+      "title": "[경기/군포] 새군포교회에서 파트 전도사님을 모십니다.",
+      "church": "새군포교회",
+      "churchURL": "",
+      "family": "감리교",
+      "denomination": "기독교대한감리회",
+      "region": "경기",
+      "district": "",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [
+        "파트타임"
+      ],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-04-22",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "새군포교회 · 경기 · 기독교대한감리회 · 전도사 · 파트타임",
+      "evidence": {
+        "denomination": {
+          "value": "기독교대한감리회",
+          "text": "기독교대한감리회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "region": {
+          "value": "경기",
+          "text": " [경기/군포] 새군포교회에서 파트 전도사님을 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "새군포교회",
+          "text": "새군포교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "[경기/군포] 새군포교회에서 파트 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "workTypes": {
+          "value": [
+            "파트타임"
+          ],
+          "text": "[경기/군포] 새군포교회에서 파트 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [],
+      "bodyHash": "d093b555d1260bf3c11474692f9dcaf468fd25c81c6a69749ab7e50b399416e6",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9352/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9352/artclView.do",
+      "id": "uhs-theology-27d290e8b52d7be6",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-04-22",
+      "currentPostedAt": "2026-04-22",
+      "repostedAt": null
+    },
+    {
+      "title": "[경기/평택서]성광교회에서 교육부 (파트)전도사님 및 부목사님을 모십니다.",
+      "church": "성광교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "경기",
+      "district": "",
+      "roles": [
+        "부목사",
+        "전도사"
+      ],
+      "workTypes": [
+        "파트타임"
+      ],
+      "fields": [],
+      "qualifications": "감리교 계통 신학대학 학부생 및 대학원생. 또는 졸업생",
+      "compensation": "미기재·원문 확인",
+      "schedule": "토(09:30~17:00) / 주일(09:0",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-11-16",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "성광교회 · 경기 · 미확인 · 부목사 · 전도사 · 파트타임",
+      "evidence": {
+        "region": {
+          "value": "경기",
+          "text": " [경기/평택서]성광교회에서 교육부 (파트)전도사님 및 부목사님을 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "성광교회",
+          "text": "교회명 : 성광교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "부목사",
+            "전도사"
+          ],
+          "text": "[경기/평택서]성광교회에서 교육부 (파트)전도사님 및 부목사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "workTypes": {
+          "value": [
+            "파트타임"
+          ],
+          "text": "[경기/평택서]성광교회에서 교육부 (파트)전도사님 및 부목사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "qualifications": {
+          "value": "감리교 계통 신학대학 학부생 및 대학원생. 또는 졸업생",
+          "text": "감리교 계통 신학대학 학부생 및 대학원생. 또는 졸업생",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "schedule": {
+          "value": "토(09:30~17:00) / 주일(09:0",
+          "text": "토(09:30~17:00) / 주일(09:0",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시"
+      ],
+      "bodyHash": "15f5165f064e38de5e629e5643e5b59a82a4e6c91cc9e99c58a02e5d749d4934",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9683/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9683/artclView.do",
+      "id": "uhs-theology-2c9f514dc2f811d4",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-11-16",
+      "currentPostedAt": "2026-11-16",
+      "repostedAt": null
+    },
+    {
+      "title": "[경기/수원권선서] 금곡교회에서 부목사님 또는 수련전도사님을 모십니다.",
+      "church": "금곡교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "경기",
+      "district": "수원시",
+      "roles": [
+        "부목사",
+        "전도사"
+      ],
+      "workTypes": [],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-09-02",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "금곡교회 · 경기 · 미확인 · 부목사 · 전도사",
+      "evidence": {
+        "region": {
+          "value": "경기",
+          "text": "수원시 서수원로 591번길 15 - 금곡교회는 성령의 감격을 함께 나누는 비전이 있는 교회입니다. 하나님께 지혜를 구하는 겸손함을 갖춘 부목회자를 위해 기도하고 있습니다. - 우리교회는 함께하는 기쁨이 있는 교회입니다. - 함께 사역할 한선종 목사는  [경기/수원권선서] 금곡교회에서 부목사님 또는 수련전도사님을 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "district": {
+          "value": "수원시",
+          "text": "수원시 서수원로 591번길 15 - 금곡교회는 성령의 감격을 함께 나누는 비전이 있는 교회입니다. 하나님께 지혜를 구하는 겸손함을 갖춘 부목회자를 위해 기도하고 있습니다. - 우리교회는 함께하는 기쁨이 있는 교회입니다. - 함께 사역할 한선종 목사는  [경기/수원권선서] 금곡교회에서 부목사님 또는 수련전도사님을 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "금곡교회",
+          "text": "금곡교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "부목사",
+            "전도사"
+          ],
+          "text": "[경기/수원권선서] 금곡교회에서 부목사님 또는 수련전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시"
+      ],
+      "bodyHash": "6f6cbc77cf8d51331b2db0e5cf8e11a8854d150492c43c0b0580eca767466dcb",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9547/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9547/artclView.do",
+      "id": "uhs-theology-30f426cc2c436c5a",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-09-02",
+      "currentPostedAt": "2026-09-02",
+      "repostedAt": null
+    },
+    {
+      "title": "[경기연회/안산서지방] 꿈의교회에서 소년부 전도사님을 모십니다.",
+      "church": "꿈의교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "미확인",
+      "district": "",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-11-26",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "꿈의교회 · 미확인 · 미확인 · 전도사",
+      "evidence": {
+        "church": {
+          "value": "꿈의교회",
+          "text": "꿈의교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "[경기연회/안산서지방] 꿈의교회에서 소년부 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시",
+        "지역 미명시"
+      ],
+      "bodyHash": "847fbd5c19a168dea1922425b12ee32c31c9034550ac4c75297f676259e652b7",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9696/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9696/artclView.do",
+      "id": "uhs-theology-355c6d2402504535",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-11-26",
+      "currentPostedAt": "2026-11-26",
+      "repostedAt": null
+    },
+    {
+      "title": "경기연회 화성중앙지방 송산교회에서 파트타임 전도사님을 모십니다.",
+      "church": "송산교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "미확인",
+      "district": "",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [
+        "파트타임"
+      ],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "월 120만원",
+      "schedule": "토(10시-17시), 주일(8시-16시)",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-10-01",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "송산교회 · 미확인 · 미확인 · 전도사 · 파트타임",
+      "evidence": {
+        "church": {
+          "value": "송산교회",
+          "text": "송산교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "경기연회 화성중앙지방 송산교회에서 파트타임 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "workTypes": {
+          "value": [
+            "파트타임"
+          ],
+          "text": "경기연회 화성중앙지방 송산교회에서 파트타임 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "compensation": {
+          "value": "월 120만원",
+          "text": "월 120만원",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "schedule": {
+          "value": "토(10시-17시), 주일(8시-16시)",
+          "text": "토(10시-17시), 주일(8시-16시)",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시",
+        "지역 미명시"
+      ],
+      "bodyHash": "4ae2d24cdbb74bb0ff5c14175797f5c71274ca63440282c61dc8b25bb84a4b35",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9602/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9602/artclView.do",
+      "id": "uhs-theology-393b1d283eed1858",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-10-01",
+      "currentPostedAt": "2026-10-01",
+      "repostedAt": null
+    },
+    {
+      "title": "[삼남연회/부산서지방] 동래온천교회에서 부교역자(부목사, 전도사)를 정중하게 모십니다.",
+      "church": "동래온천교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "미확인",
+      "district": "",
+      "roles": [
+        "부목사",
+        "전도사"
+      ],
+      "workTypes": [],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-10-01",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "동래온천교회 · 미확인 · 미확인 · 부목사 · 전도사",
+      "evidence": {
+        "church": {
+          "value": "동래온천교회",
+          "text": "동래온천교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "부목사",
+            "전도사"
+          ],
+          "text": "[삼남연회/부산서지방] 동래온천교회에서 부교역자(부목사, 전도사)를 정중하게 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시",
+        "지역 미명시"
+      ],
+      "bodyHash": "a9d0cb50c9e3957fcee81cdb9e61ffd7161e2319f32832e1d3aba954246c3063",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9608/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9608/artclView.do",
+      "id": "uhs-theology-5400d8e19bf8a06f",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-10-01",
+      "currentPostedAt": "2026-10-01",
+      "repostedAt": null
+    },
+    {
+      "title": "[서울 연회/노원 지방] 송천교회에서 전도사님을 모십니다.",
+      "church": "송천교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "서울",
+      "district": "",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-06-01",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "송천교회 · 서울 · 미확인 · 전도사",
+      "evidence": {
+        "region": {
+          "value": "서울",
+          "text": " [서울 연회/노원 지방] 송천교회에서 전도사님을 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "송천교회",
+          "text": "송천교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "[서울 연회/노원 지방] 송천교회에서 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시"
+      ],
+      "bodyHash": "876fc341b8ff9f3743ebf5d8ec3fce6898ac22ff8c13b79009334cdc4342d399",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9400/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9400/artclView.do",
+      "id": "uhs-theology-57eaef50be46deba",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-06-01",
+      "currentPostedAt": "2026-06-01",
+      "repostedAt": null
+    },
+    {
+      "title": "[중앙연회/이천북지방] 이천중앙교회에서 초등부 교육전도사님을 모십니다.",
+      "church": "이천중앙교회",
+      "churchURL": "",
+      "family": "감리교",
+      "denomination": "기독교대한감리회",
+      "region": "경기",
+      "district": "이천시",
+      "roles": [
+        "교육전도사"
+      ],
+      "workTypes": [],
+      "fields": [
+        "어린이"
+      ],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-04-30",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "이천중앙교회 · 경기 · 기독교대한감리회 · 교육전도사",
+      "evidence": {
+        "denomination": {
+          "value": "기독교대한감리회",
+          "text": "기독교대한감리회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "region": {
+          "value": "경기",
+          "text": "경기도 이천시 경충대로 2675번길 6 (Tel.[연락처는 원문 확인])- 홈페이지: www.2000cmc.com- 유튜브: 이천중앙교회 1. 모집분야- 인원: 초등부(4-6학년) 교육전도사 1명 2. 지원자격1) 기독교대한감리회 계통 신학대학교 재학 [중앙연회/이천북지방] 이천중앙교회에서 초등부 교육전도사님을 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "district": {
+          "value": "이천시",
+          "text": "경기도 이천시 경충대로 2675번길 6 (Tel.[연락처는 원문 확인])- 홈페이지: www.2000cmc.com- 유튜브: 이천중앙교회 1. 모집분야- 인원: 초등부(4-6학년) 교육전도사 1명 2. 지원자격1) 기독교대한감리회 계통 신학대학교 재학 [중앙연회/이천북지방] 이천중앙교회에서 초등부 교육전도사님을 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "이천중앙교회",
+          "text": "이천중앙교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "교육전도사"
+          ],
+          "text": "[중앙연회/이천북지방] 이천중앙교회에서 초등부 교육전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "fields": {
+          "value": [
+            "어린이"
+          ],
+          "text": "[중앙연회/이천북지방] 이천중앙교회에서 초등부 교육전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [],
+      "bodyHash": "fe2c8e55f445056fa985d0a0d1a9185df442a40800cb6ff44b356124a8d32c1f",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9366/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9366/artclView.do",
+      "id": "uhs-theology-5f07094e09081d96",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-04-30",
+      "currentPostedAt": "2026-04-30",
+      "repostedAt": null
+    },
+    {
+      "title": "경기연회 화성중앙지방 송산교회에서 파트타임 전도사님을 모십니다.",
+      "church": "송산교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "미확인",
+      "district": "",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [
+        "파트타임"
+      ],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "월 120만원",
+      "schedule": "토(10시-17시), 주일(8시-16시)",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-11-05",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "송산교회 · 미확인 · 미확인 · 전도사 · 파트타임",
+      "evidence": {
+        "church": {
+          "value": "송산교회",
+          "text": "송산교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "경기연회 화성중앙지방 송산교회에서 파트타임 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "workTypes": {
+          "value": [
+            "파트타임"
+          ],
+          "text": "경기연회 화성중앙지방 송산교회에서 파트타임 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "compensation": {
+          "value": "월 120만원",
+          "text": "월 120만원",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "schedule": {
+          "value": "토(10시-17시), 주일(8시-16시)",
+          "text": "토(10시-17시), 주일(8시-16시)",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시",
+        "지역 미명시"
+      ],
+      "bodyHash": "4ae2d24cdbb74bb0ff5c14175797f5c71274ca63440282c61dc8b25bb84a4b35",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9662/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9662/artclView.do",
+      "id": "uhs-theology-66eb7f76e86146e7",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-11-05",
+      "currentPostedAt": "2026-11-05",
+      "repostedAt": null
+    },
+    {
+      "title": "[서울남/양천]세신교회에서 풀타임(수련목), 파트타임전도사님을 모십니다.",
+      "church": "세신교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "서울",
+      "district": "양천구",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [
+        "파트타임",
+        "전임"
+      ],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-05-27",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "세신교회 · 서울 · 미확인 · 전도사 · 파트타임 · 전임",
+      "evidence": {
+        "region": {
+          "value": "서울",
+          "text": "서울 양천구 목동동로 75(4) 홈페이지: http://www.seshin.org2. 모집인원: 풀타임 또는 수련목회자 파트타임 0명3. 사역분야: 풀타임 또는 수련목회자 - 교회학교, 목회지원 파트타임 - 교회학교4. 지원자격: 1) 풀타임 또는 수 [서울남/양천]세신교회에서 풀타임(수련목), 파트타임전도사님을 모십니다",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "district": {
+          "value": "양천구",
+          "text": "서울 양천구 목동동로 75(4) 홈페이지: http://www.seshin.org2. 모집인원: 풀타임 또는 수련목회자 파트타임 0명3. 사역분야: 풀타임 또는 수련목회자 - 교회학교, 목회지원 파트타임 - 교회학교4. 지원자격: 1) 풀타임 또는 수 [서울남/양천]세신교회에서 풀타임(수련목), 파트타임전도사님을 모십니다",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "세신교회",
+          "text": "세신교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "[서울남/양천]세신교회에서 풀타임(수련목), 파트타임전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "workTypes": {
+          "value": [
+            "파트타임",
+            "전임"
+          ],
+          "text": "[서울남/양천]세신교회에서 풀타임(수련목), 파트타임전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시"
+      ],
+      "bodyHash": "5b9fbea9e8a8c96188660a32c1d3d4af319beef433bc1b430f569c00b25cf6ac",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9397/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9397/artclView.do",
+      "id": "uhs-theology-6c0c78f8271c159e",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-05-27",
+      "currentPostedAt": "2026-05-27",
+      "repostedAt": null
+    },
+    {
+      "title": "경기 안산 대부지방회 대부교회에서 중고등부 교육 전도사님을 모십니다. 구인 글 입니다.",
+      "church": "대부교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "경기",
+      "district": "안산시",
+      "roles": [
+        "교육전도사",
+        "전도사"
+      ],
+      "workTypes": [],
+      "fields": [
+        "청소년"
+      ],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-10-14",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "대부교회 · 경기 · 미확인 · 교육전도사 · 전도사",
+      "evidence": {
+        "region": {
+          "value": "경기",
+          "text": "안산시 단원구 대부중앙로 185 (유트브 \"대부교회\" 검색)1. 지원 대상1) 감리교 계통 신학대학, 대학원 재학 또는 졸업생(남자는 군필자 또는 면제자)2) 사역은 11월 부터 가능합니다.3) 1총 보통 면허 소지자, 중고등부 학생 소수 차량 운행  경기 안산 대부지방회 대부교회에서 중고등부 교육 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "district": {
+          "value": "안산시",
+          "text": "안산시 단원구 대부중앙로 185 (유트브 \"대부교회\" 검색)1. 지원 대상1) 감리교 계통 신학대학, 대학원 재학 또는 졸업생(남자는 군필자 또는 면제자)2) 사역은 11월 부터 가능합니다.3) 1총 보통 면허 소지자, 중고등부 학생 소수 차량 운행  경기 안산 대부지방회 대부교회에서 중고등부 교육 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "대부교회",
+          "text": "대부교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "교육전도사",
+            "전도사"
+          ],
+          "text": "경기 안산 대부지방회 대부교회에서 중고등부 교육 전도사님을 모십니다. 구인 글 입니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "fields": {
+          "value": [
+            "청소년"
+          ],
+          "text": "경기 안산 대부지방회 대부교회에서 중고등부 교육 전도사님을 모십니다. 구인 글 입니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시"
+      ],
+      "bodyHash": "75de240faad01fd7e3058748a157c4a07a9c4036454cf40b6b709e95cfaeee70",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9630/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9630/artclView.do",
+      "id": "uhs-theology-6fef9b88ea9958a4",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-10-14",
+      "currentPostedAt": "2026-10-14",
+      "repostedAt": null
+    },
+    {
+      "title": "[서울남/송파] 브니엘교회에서 파트 교역자(목사,전도사)님을 모십니다.",
+      "church": "브니엘교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "서울",
+      "district": "송파구",
+      "roles": [
+        "전도사",
+        "목사"
+      ],
+      "workTypes": [
+        "파트타임"
+      ],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "교회 내규를 따름",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-08-24",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "브니엘교회 · 서울 · 미확인 · 전도사 · 목사 · 파트타임",
+      "evidence": {
+        "region": {
+          "value": "서울",
+          "text": "서울 송파구 양산로 13) 홈페이지 : http://www.peniel4u.or.kr / 유튜브 : 브니엘교회 검색2. 모집분야1) 파트사역자 교육부서 파트(유치부) 3. 사역내용-부서: 교육부서(협의 후 진행)-출근: 토요일, 주일* 금요일 저녁(첫 [서울남/송파] 브니엘교회에서 파트 교역자(목사,전도사)님을 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "district": {
+          "value": "송파구",
+          "text": "서울 송파구 양산로 13) 홈페이지 : http://www.peniel4u.or.kr / 유튜브 : 브니엘교회 검색2. 모집분야1) 파트사역자 교육부서 파트(유치부) 3. 사역내용-부서: 교육부서(협의 후 진행)-출근: 토요일, 주일* 금요일 저녁(첫 [서울남/송파] 브니엘교회에서 파트 교역자(목사,전도사)님을 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "브니엘교회",
+          "text": "브니엘교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사",
+            "목사"
+          ],
+          "text": "[서울남/송파] 브니엘교회에서 파트 교역자(목사,전도사)님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "workTypes": {
+          "value": [
+            "파트타임"
+          ],
+          "text": "[서울남/송파] 브니엘교회에서 파트 교역자(목사,전도사)님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "compensation": {
+          "value": "교회 내규를 따름",
+          "text": "교회 내규를 따름",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시"
+      ],
+      "bodyHash": "25dd6adc55b4e0cae89a07c3ad5d3f26778e189a4b0e9a027c683be370baef36",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9531/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9531/artclView.do",
+      "id": "uhs-theology-71c201976988c77c",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-08-24",
+      "currentPostedAt": "2026-08-24",
+      "repostedAt": null
+    },
+    {
+      "title": "(삼남연회/부산남지방) 웨슬리마을 해뜨는집 기관사역자를 청빙합니다.",
+      "church": "교회명 미확인",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "미확인",
+      "district": "",
+      "roles": [],
+      "workTypes": [],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-11-11",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "교회명 미확인 · 미확인 · 미확인",
+      "evidence": {},
+      "reviewReasons": [
+        "교단 미명시",
+        "지역 미명시",
+        "교회명 미확인",
+        "직책 미명시"
+      ],
+      "bodyHash": "c6ee43f1ee5ecd07ef312d8e510df1fb4efef52ed1e16693fb31790840b370e6",
+      "reviewRequired": true,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9671/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9671/artclView.do",
+      "id": "uhs-theology-7844a4046189ac4b",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-11-11",
+      "currentPostedAt": "2026-11-11",
+      "repostedAt": null
+    },
+    {
+      "title": "[서울남/강남] 광림교회 청장년부 공동체와 함께 목회할 전도사님을 모십니다.",
+      "church": "광림교회",
+      "churchURL": "",
+      "family": "감리교",
+      "denomination": "기독교대한감리회",
+      "region": "미확인",
+      "district": "",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-09-16",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "광림교회 · 미확인 · 기독교대한감리회 · 전도사",
+      "evidence": {
+        "denomination": {
+          "value": "기독교대한감리회",
+          "text": "기독교대한감리회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "광림교회",
+          "text": "광림교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "[서울남/강남] 광림교회 청장년부 공동체와 함께 목회할 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "지역 미명시"
+      ],
+      "bodyHash": "28073f6adac4652bb6a09f4250f8567a7b337dea55f2ddcb47506096e9e49d28",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9562/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9562/artclView.do",
+      "id": "uhs-theology-790cf63adeeafa85",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-09-16",
+      "currentPostedAt": "2026-09-16",
+      "repostedAt": null
+    },
+    {
+      "title": "[동부/춘천서] 세움교회에서 함께 동역할 교육전도사님을 모십니다.",
+      "church": "세움교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "강원",
+      "district": "춘천시",
+      "roles": [
+        "교육전도사"
+      ],
+      "workTypes": [],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-10-14",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "세움교회 · 강원 · 미확인 · 교육전도사",
+      "evidence": {
+        "region": {
+          "value": "강원",
+          "text": "강원특별자치도 춘천시 소양로 163번길 10 세움교회*홈페이지 : www.seumch.kr 1. 사역 (교육전도사 : 1명)- 토요일(예배 준비), 주일(담당 사역)- 교회학교(부서는 면접시 협의)2. 지원 자격- 감리교 계통 신학대학원 대학원생 또는 [동부/춘천서] 세움교회에서 함께 동역할 교육전도사님을 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "district": {
+          "value": "춘천시",
+          "text": "강원특별자치도 춘천시 소양로 163번길 10 세움교회*홈페이지 : www.seumch.kr 1. 사역 (교육전도사 : 1명)- 토요일(예배 준비), 주일(담당 사역)- 교회학교(부서는 면접시 협의)2. 지원 자격- 감리교 계통 신학대학원 대학원생 또는 [동부/춘천서] 세움교회에서 함께 동역할 교육전도사님을 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "세움교회",
+          "text": "세움교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "교육전도사"
+          ],
+          "text": "[동부/춘천서] 세움교회에서 함께 동역할 교육전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시"
+      ],
+      "bodyHash": "e6ea2a07580e5aa46c06383f5478b1b7d41dd2ca8353d198840e42c106c73db5",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9629/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9629/artclView.do",
+      "id": "uhs-theology-7938069cc9ddccd0",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-10-14",
+      "currentPostedAt": "2026-10-14",
+      "repostedAt": null
+    },
+    {
+      "title": "충청연회 천안서지방 천안늘사랑교회 사역자 청빙 공고",
+      "church": "천안늘사랑교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "미확인",
+      "district": "",
+      "roles": [],
+      "workTypes": [],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "월 120만원 - 사택 제공",
+      "schedule": "토(10시-17시), 주일(8시-16시) 6",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-11-11",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "천안늘사랑교회 · 미확인 · 미확인",
+      "evidence": {
+        "church": {
+          "value": "천안늘사랑교회",
+          "text": "천안늘사랑교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "compensation": {
+          "value": "월 120만원 - 사택 제공",
+          "text": "월 120만원 - 사택 제공",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "schedule": {
+          "value": "토(10시-17시), 주일(8시-16시) 6",
+          "text": "토(10시-17시), 주일(8시-16시) 6",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시",
+        "지역 미명시",
+        "직책 미명시"
+      ],
+      "bodyHash": "745bb54778724c9377f34faa80fbb8d33921922a33ed13bfb454570f0c0d170e",
+      "reviewRequired": true,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9672/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9672/artclView.do",
+      "id": "uhs-theology-80029a20cf3a0a80",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-11-11",
+      "currentPostedAt": "2026-11-11",
+      "repostedAt": null
+    },
+    {
+      "title": "경기연회 화성중앙지방 송산교회에서 파트타임 전도사님을 모십니다.",
+      "church": "송산교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "미확인",
+      "district": "",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [
+        "파트타임"
+      ],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "월 120만원",
+      "schedule": "토(10시-17시), 주일(8시-16시)",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-12-01",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "송산교회 · 미확인 · 미확인 · 전도사 · 파트타임",
+      "evidence": {
+        "church": {
+          "value": "송산교회",
+          "text": "송산교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "경기연회 화성중앙지방 송산교회에서 파트타임 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "workTypes": {
+          "value": [
+            "파트타임"
+          ],
+          "text": "경기연회 화성중앙지방 송산교회에서 파트타임 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "compensation": {
+          "value": "월 120만원",
+          "text": "월 120만원",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "schedule": {
+          "value": "토(10시-17시), 주일(8시-16시)",
+          "text": "토(10시-17시), 주일(8시-16시)",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시",
+        "지역 미명시"
+      ],
+      "bodyHash": "4ae2d24cdbb74bb0ff5c14175797f5c71274ca63440282c61dc8b25bb84a4b35",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9707/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9707/artclView.do",
+      "id": "uhs-theology-89e6471fce543d0f",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-12-01",
+      "currentPostedAt": "2026-12-01",
+      "repostedAt": null
+    },
+    {
+      "title": "[중부/연수동] 인천중앙교회 목회환경, 교회투어, 비전공개 - 2027년 전임(수련목)사역자 모집공고",
+      "church": "인천중앙교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "미확인",
+      "district": "",
+      "roles": [],
+      "workTypes": [
+        "전임"
+      ],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-08-25",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "인천중앙교회 · 미확인 · 미확인 · 전임",
+      "evidence": {
+        "church": {
+          "value": "인천중앙교회",
+          "text": "인천중앙교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "workTypes": {
+          "value": [
+            "전임"
+          ],
+          "text": "[중부/연수동] 인천중앙교회 목회환경, 교회투어, 비전공개 - 2027년 전임(수련목)사역자 모집공고 ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시",
+        "지역 미명시",
+        "직책 미명시"
+      ],
+      "bodyHash": "7672fe74838ceb4ca8e31ff0d92f9e2618a8084eb6437b7c7bcd00cd375996e5",
+      "reviewRequired": true,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9534/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9534/artclView.do",
+      "id": "uhs-theology-8f15a71537de85be",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-08-25",
+      "currentPostedAt": "2026-08-25",
+      "repostedAt": null
+    },
+    {
+      "title": "[서울남/강서동] 화곡동교회에서 파트타임, 풀타임 전도사님을 모십니다.",
+      "church": "화곡동교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "미확인",
+      "district": "",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [
+        "파트타임",
+        "전임"
+      ],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-11-30",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "화곡동교회 · 미확인 · 미확인 · 전도사 · 파트타임 · 전임",
+      "evidence": {
+        "church": {
+          "value": "화곡동교회",
+          "text": "화곡동교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "[서울남/강서동] 화곡동교회에서 파트타임, 풀타임 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "workTypes": {
+          "value": [
+            "파트타임",
+            "전임"
+          ],
+          "text": "[서울남/강서동] 화곡동교회에서 파트타임, 풀타임 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시",
+        "지역 미명시"
+      ],
+      "bodyHash": "fcc5d354b5a4195d8d27a1869ab10b5750fa39a5b6bcafca3269fc40420dc872",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9698/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9698/artclView.do",
+      "id": "uhs-theology-95e159d647aa2b80",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-11-30",
+      "currentPostedAt": "2026-11-30",
+      "repostedAt": null
+    },
+    {
+      "title": "[서울남/강남] 광림남교회 교회학교 전도사님(파트)을 정중히 모십니다.",
+      "church": "광림남교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "경기",
+      "district": "용인시",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [
+        "파트타임"
+      ],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-05-21",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "광림남교회 · 경기 · 미확인 · 전도사 · 파트타임",
+      "evidence": {
+        "region": {
+          "value": "경기",
+          "text": "용인시 기흥구 동백죽전대로 245, 광림교회 지성전)1. 사역분야교회학교 교육전도사* 부서는 면접시 협의, 조정될 수 있습니다.2. 자격감리교계통 신학대학원 졸업자 및 졸업 예정자※ 신학대학교 4학년 이상 지원가능3. 모집인원파트타임(금요예배 참석,  [서울남/강남] 광림남교회 교회학교 전도사님(파트)을 정중히 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "district": {
+          "value": "용인시",
+          "text": "용인시 기흥구 동백죽전대로 245, 광림교회 지성전)1. 사역분야교회학교 교육전도사* 부서는 면접시 협의, 조정될 수 있습니다.2. 자격감리교계통 신학대학원 졸업자 및 졸업 예정자※ 신학대학교 4학년 이상 지원가능3. 모집인원파트타임(금요예배 참석,  [서울남/강남] 광림남교회 교회학교 전도사님(파트)을 정중히 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "광림남교회",
+          "text": "광림남교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "[서울남/강남] 광림남교회 교회학교 전도사님(파트)을 정중히 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "workTypes": {
+          "value": [
+            "파트타임"
+          ],
+          "text": "[서울남/강남] 광림남교회 교회학교 전도사님(파트)을 정중히 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시"
+      ],
+      "bodyHash": "8e2f845a3002b773ef3dc636066d920ca866d4afe123b788789078719d007f76",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9388/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9388/artclView.do",
+      "id": "uhs-theology-97ab3d0921bbddb3",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-05-21",
+      "currentPostedAt": "2026-05-21",
+      "repostedAt": null
+    },
+    {
+      "title": "[중부연회/시흥북지방]신천교회에서 수련목회자(혹은 전임전도사), 교육전도사를 모십니다.",
+      "church": "신천교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "미확인",
+      "district": "",
+      "roles": [
+        "교육전도사"
+      ],
+      "workTypes": [
+        "전임"
+      ],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-07-28",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "신천교회 · 미확인 · 미확인 · 교육전도사 · 전임",
+      "evidence": {
+        "church": {
+          "value": "신천교회",
+          "text": "신천교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "교육전도사"
+          ],
+          "text": "[중부연회/시흥북지방]신천교회에서 수련목회자(혹은 전임전도사), 교육전도사를 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "workTypes": {
+          "value": [
+            "전임"
+          ],
+          "text": "[중부연회/시흥북지방]신천교회에서 수련목회자(혹은 전임전도사), 교육전도사를 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시",
+        "지역 미명시"
+      ],
+      "bodyHash": "768178561685b2eb1755f9cc9549e0568c50160cee9c5496fa970fbb047c2757",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9466/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9466/artclView.do",
+      "id": "uhs-theology-9d0fe5b3e8cdb6fe",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-07-28",
+      "currentPostedAt": "2026-07-28",
+      "repostedAt": null
+    },
+    {
+      "title": "[서울/중구용산] 상동교회 담임목사 청빙 공고",
+      "church": "상동교회",
+      "churchURL": "",
+      "family": "감리교",
+      "denomination": "기독교대한감리회",
+      "region": "서울",
+      "district": "",
+      "roles": [
+        "담임목사"
+      ],
+      "workTypes": [],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-07-08",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "상동교회 · 서울 · 기독교대한감리회 · 담임목사",
+      "evidence": {
+        "denomination": {
+          "value": "기독교대한감리회",
+          "text": "기독교대한감리회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "region": {
+          "value": "서울",
+          "text": " [서울/중구용산] 상동교회 담임목사 청빙 공고",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "상동교회",
+          "text": "상동교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "담임목사"
+          ],
+          "text": "[서울/중구용산] 상동교회 담임목사 청빙 공고 ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [],
+      "bodyHash": "a63e5eebf0ae60c1d1c5d9fb6bcec59318dfe3892c0c46d0a947c5e9326ba92f",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9447/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9447/artclView.do",
+      "id": "uhs-theology-a2d2695f811bdc19",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-07-08",
+      "currentPostedAt": "2026-07-08",
+      "repostedAt": null
+    },
+    {
+      "title": "[서울남/강남] 광림교회 교회학교에서 함께 목회할 전도사님을 모십니다.",
+      "church": "광림교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "미확인",
+      "district": "",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-08-06",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "광림교회 · 미확인 · 미확인 · 전도사",
+      "evidence": {
+        "church": {
+          "value": "광림교회",
+          "text": "광림교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "[서울남/강남] 광림교회 교회학교에서 함께 목회할 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시",
+        "지역 미명시"
+      ],
+      "bodyHash": "b2953bf45402f549e7b4aace77bbc26ef31dccc1596cbceda3ba4a4b6c2b5c03",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9487/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9487/artclView.do",
+      "id": "uhs-theology-a4b6f9bbb8c0116c",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-08-06",
+      "currentPostedAt": "2026-08-06",
+      "repostedAt": null
+    },
+    {
+      "title": "[서울남/강서동] 화곡동교회에서 교회학교와 청년부 전도사님을 모십니다.",
+      "church": "화곡동교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "미확인",
+      "district": "",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [],
+      "fields": [
+        "청년"
+      ],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-08-18",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "화곡동교회 · 미확인 · 미확인 · 전도사",
+      "evidence": {
+        "church": {
+          "value": "화곡동교회",
+          "text": "화곡동교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "[서울남/강서동] 화곡동교회에서 교회학교와 청년부 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "fields": {
+          "value": [
+            "청년"
+          ],
+          "text": "[서울남/강서동] 화곡동교회에서 교회학교와 청년부 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시",
+        "지역 미명시"
+      ],
+      "bodyHash": "b65c6b367cf734ad9de537a0cce322eccf532a382185924635baa2bb5e229863",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9515/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9515/artclView.do",
+      "id": "uhs-theology-a6f0121676858906",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-08-18",
+      "currentPostedAt": "2026-08-18",
+      "repostedAt": null
+    },
+    {
+      "title": "경기연회 화성중앙지방회 송산교회에서 동역하실 전도사님을 모십니다.",
+      "church": "송산교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "미확인",
+      "district": "",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "월 130만원(학생일 경우 학기당 장학금 100만원, 명절 상여금 등)",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-08-06",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "송산교회 · 미확인 · 미확인 · 전도사",
+      "evidence": {
+        "church": {
+          "value": "송산교회",
+          "text": "송산교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "경기연회 화성중앙지방회 송산교회에서 동역하실 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "compensation": {
+          "value": "월 130만원(학생일 경우 학기당 장학금 100만원, 명절 상여금 등)",
+          "text": "월 130만원(학생일 경우 학기당 장학금 100만원, 명절 상여금 등)",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시",
+        "지역 미명시"
+      ],
+      "bodyHash": "b223c0129cdf01f14355fc6b5bcea99117111b124fffb3b8b89998157001b198",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9486/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9486/artclView.do",
+      "id": "uhs-theology-aee89309fc582c1f",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-08-06",
+      "currentPostedAt": "2026-08-06",
+      "repostedAt": null
+    },
+    {
+      "title": "[중부/인천서] 인천성산감리교회에서 교육부(유아유치부, 초등부) 파트 전도사님을 모십니다.",
+      "church": "중부연회 인천서지방 인천성산교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "인천",
+      "district": "",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [
+        "파트타임"
+      ],
+      "fields": [
+        "어린이"
+      ],
+      "qualifications": "원문에서 확인",
+      "compensation": "월 120만원 + @(추석 구정, 성탄절, 생일)",
+      "schedule": "금요저녁예배, 토요일(9:30-17:00), 주일",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-08-18",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "중부연회 인천서지방 인천성산교회 · 인천 · 미확인 · 전도사 · 파트타임",
+      "evidence": {
+        "region": {
+          "value": "인천",
+          "text": "인천광역시 중구 답동로 24번길 7 - 홈페이지 : www.i-seongsan.or.kr - Youtube에서 \"인천성산감리교회\"를 검색하시면, 더 자세히 아실 수 있습니다.2. 모집- 교육부(유아유치부 / 초등부) 0명- 모집기간: 충원시까지- 연령 [중부/인천서] 인천성산감리교회에서 교육부(유아유치부, 초등부) 파트 ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "중부연회 인천서지방 인천성산교회",
+          "text": "교회명 : 중부연회 인천서지방 인천성산교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "[중부/인천서] 인천성산감리교회에서 교육부(유아유치부, 초등부) 파트 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "workTypes": {
+          "value": [
+            "파트타임"
+          ],
+          "text": "[중부/인천서] 인천성산감리교회에서 교육부(유아유치부, 초등부) 파트 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "fields": {
+          "value": [
+            "어린이"
+          ],
+          "text": "[중부/인천서] 인천성산감리교회에서 교육부(유아유치부, 초등부) 파트 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "compensation": {
+          "value": "월 120만원 + @(추석 구정, 성탄절, 생일)",
+          "text": "월 120만원 + @(추석 구정, 성탄절, 생일)",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "schedule": {
+          "value": "금요저녁예배, 토요일(9:30-17:00), 주일",
+          "text": "금요저녁예배, 토요일(9:30-17:00), 주일",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시"
+      ],
+      "bodyHash": "ee8a05c5878421540cf551b913e37c2d66ec4e06eb0886ee7de85102cfcac766",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9514/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9514/artclView.do",
+      "id": "uhs-theology-b8cee7f1d0ebff50",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-08-18",
+      "currentPostedAt": "2026-08-18",
+      "repostedAt": null
+    },
+    {
+      "title": "[사역지 공고 게시 요청] 중부연회 부평동지방 인천 부평중앙감리교회 사역자 청빙",
+      "church": "부평중앙감리교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "인천",
+      "district": "",
+      "roles": [],
+      "workTypes": [],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-12-08",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "부평중앙감리교회 · 인천 · 미확인",
+      "evidence": {
+        "region": {
+          "value": "인천",
+          "text": " [사역지 공고 게시 요청] 중부연회 부평동지방 인천 부평중앙감리교회 사역자 청빙",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "부평중앙감리교회",
+          "text": "부평중앙감리교회",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시",
+        "직책 미명시"
+      ],
+      "bodyHash": "966d2e7843459834d5a0b9120d90c8cec99e1aff207b77ca2c446bc5b61a768c",
+      "reviewRequired": true,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9736/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9736/artclView.do",
+      "id": "uhs-theology-d0fa738406d4bfe1",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-12-08",
+      "currentPostedAt": "2026-12-08",
+      "repostedAt": null
+    },
+    {
+      "title": "[서울/중구용산] 예수마을교회에서 교회학교, 중고등부 전도사님을 모십니다.",
+      "church": "예수마을교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "서울",
+      "district": "",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [],
+      "fields": [
+        "청소년"
+      ],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-10-06",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "예수마을교회 · 서울 · 미확인 · 전도사",
+      "evidence": {
+        "region": {
+          "value": "서울",
+          "text": "서울 중구 퇴계로 88길 382) 홈페이지 : http://www.jtm.or.kr/2. 모집인원 및 사역분야1) 모집인원 : 교육전도사 1명 남, 여2) 사역분야 : 교회학교 초등부, 중고등부3. 지원 자격1) 감리교 계통 신학대학교 및 대학원 재학 [서울/중구용산] 예수마을교회에서 교회학교, 중고등부 전도사님을 모십니",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "예수마을교회",
+          "text": "예수마을교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "[서울/중구용산] 예수마을교회에서 교회학교, 중고등부 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "fields": {
+          "value": [
+            "청소년"
+          ],
+          "text": "[서울/중구용산] 예수마을교회에서 교회학교, 중고등부 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시"
+      ],
+      "bodyHash": "b3d604637c3ce0c4ff9ad33060ddc589828c4e3596663377e793ffe0cf4a5006",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9610/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9610/artclView.do",
+      "id": "uhs-theology-d2da4b4269cdcedd",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-10-06",
+      "currentPostedAt": "2026-10-06",
+      "repostedAt": null
+    },
+    {
+      "title": "[서울남/강남] 광림교회 교회학교에서 함께 목회할 전도사님을 모십니다.",
+      "church": "광림교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "미확인",
+      "district": "",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-09-16",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "광림교회 · 미확인 · 미확인 · 전도사",
+      "evidence": {
+        "church": {
+          "value": "광림교회",
+          "text": "광림교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "[서울남/강남] 광림교회 교회학교에서 함께 목회할 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시",
+        "지역 미명시"
+      ],
+      "bodyHash": "9c0cc0d0e17202e26f5bb4e4194debbb94404e503f9d5f85d94ea8fb41b0e63d",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9563/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9563/artclView.do",
+      "id": "uhs-theology-d708a77b2f465210",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-09-16",
+      "currentPostedAt": "2026-09-16",
+      "repostedAt": null
+    },
+    {
+      "title": "용인만나교회에서 함께 사역할 전도사님을 모십니다.",
+      "church": "용인만나교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "경기",
+      "district": "용인시",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-05-21",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "용인만나교회 · 경기 · 미확인 · 전도사",
+      "evidence": {
+        "region": {
+          "value": "경기",
+          "text": "경기도 용인시 처인구 양지면 주북로173번길 172. 모집분야, 인원, 근무일자1) 미취학부 및 교회에서 요청하는 파트사역 / 모집인원 : 1명 2) 사역일시 : - 수요일 | 18:00-21:30 수요저녁예배(성서학당, 전심기도회) - 토요일 | 1 용인만나교회에서 함께 사역할 전도사님을 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "district": {
+          "value": "용인시",
+          "text": "경기도 용인시 처인구 양지면 주북로173번길 172. 모집분야, 인원, 근무일자1) 미취학부 및 교회에서 요청하는 파트사역 / 모집인원 : 1명 2) 사역일시 : - 수요일 | 18:00-21:30 수요저녁예배(성서학당, 전심기도회) - 토요일 | 1 용인만나교회에서 함께 사역할 전도사님을 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "용인만나교회",
+          "text": "용인만나교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "용인만나교회에서 함께 사역할 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시"
+      ],
+      "bodyHash": "a2ba74b909ffe81e120cb7f23ac06e5f82f34fac053621d98ca879145f61c0c6",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9389/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9389/artclView.do",
+      "id": "uhs-theology-d81f5f38e4e0d8fa",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-05-21",
+      "currentPostedAt": "2026-05-21",
+      "repostedAt": null
+    },
+    {
+      "title": "[서울남/강남] 광림교회 청장년부 공동체와 함께 목회할 전도사님을 모십니다.",
+      "church": "광림교회",
+      "churchURL": "",
+      "family": "감리교",
+      "denomination": "기독교대한감리회",
+      "region": "미확인",
+      "district": "",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-08-18",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "광림교회 · 미확인 · 기독교대한감리회 · 전도사",
+      "evidence": {
+        "denomination": {
+          "value": "기독교대한감리회",
+          "text": "기독교대한감리회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "광림교회",
+          "text": "광림교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "[서울남/강남] 광림교회 청장년부 공동체와 함께 목회할 전도사님을 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "지역 미명시"
+      ],
+      "bodyHash": "86aea69ecb527c9d8a18e52d3352334987dd2683c915af4ecafad99c7c0871e4",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9516/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9516/artclView.do",
+      "id": "uhs-theology-de4253cbd6df6ed6",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-08-18",
+      "currentPostedAt": "2026-08-18",
+      "repostedAt": null
+    },
+    {
+      "title": "[중앙연회/양평지방] 양평감리교회에서 풀타임 전도사(수련목 가능) 또는 파트전도사(협의)를 모십니다.",
+      "church": "양평감리교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "경기",
+      "district": "양평군",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [
+        "파트타임",
+        "전임"
+      ],
+      "fields": [],
+      "qualifications": "감리교단 및 정규신학 대학교, 대학원 재학 또",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-11-16",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "양평감리교회 · 경기 · 미확인 · 전도사 · 파트타임 · 전임",
+      "evidence": {
+        "region": {
+          "value": "경기",
+          "text": "경기도 양평군 양평읍 시민로24번길 11- 홈페이지: https://www.ypmch.kr2. 사역분야 및 모집- 지원분야 : 교육부서 및 예배(찬양) 등.- 지원자격 : 감리교단 및 정규신학 대학교, 대학원 재학 또 [중앙연회/양평지방] 양평감리교회에서 풀타임 전도사(수련목 가능) 또는 파트전도사(협의)를 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "district": {
+          "value": "양평군",
+          "text": "경기도 양평군 양평읍 시민로24번길 11- 홈페이지: https://www.ypmch.kr2. 사역분야 및 모집- 지원분야 : 교육부서 및 예배(찬양) 등.- 지원자격 : 감리교단 및 정규신학 대학교, 대학원 재학 또 [중앙연회/양평지방] 양평감리교회에서 풀타임 전도사(수련목 가능) 또는 파트전도사(협의)를 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "양평감리교회",
+          "text": "양평감리교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "[중앙연회/양평지방] 양평감리교회에서 풀타임 전도사(수련목 가능) 또는 파트전도사(협의)를 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "workTypes": {
+          "value": [
+            "파트타임",
+            "전임"
+          ],
+          "text": "[중앙연회/양평지방] 양평감리교회에서 풀타임 전도사(수련목 가능) 또는 파트전도사(협의)를 모십니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "qualifications": {
+          "value": "감리교단 및 정규신학 대학교, 대학원 재학 또",
+          "text": "감리교단 및 정규신학 대학교, 대학원 재학 또",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시"
+      ],
+      "bodyHash": "5189afa480ab1eb01544559b3ecd8525f141dbbef2b8ba5483f076c88ecac83d",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9684/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9684/artclView.do",
+      "id": "uhs-theology-e4b17dd9313523ad",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-11-16",
+      "currentPostedAt": "2026-11-16",
+      "repostedAt": null
+    },
+    {
+      "title": "[충청/서산]서산제일교회에서 전임전도사님(수련목예정자포함), 파트전도사님, 간사님을 모집합니다.",
+      "church": "서산제일교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "미확인",
+      "district": "",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [
+        "파트타임",
+        "전임"
+      ],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-05-21",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "서산제일교회 · 미확인 · 미확인 · 전도사 · 파트타임 · 전임",
+      "evidence": {
+        "church": {
+          "value": "서산제일교회",
+          "text": "서산제일교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "[충청/서산]서산제일교회에서 전임전도사님(수련목예정자포함), 파트전도사님, 간사님을 모집합니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "workTypes": {
+          "value": [
+            "파트타임",
+            "전임"
+          ],
+          "text": "[충청/서산]서산제일교회에서 전임전도사님(수련목예정자포함), 파트전도사님, 간사님을 모집합니다. ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시",
+        "지역 미명시"
+      ],
+      "bodyHash": "2e38924230fbded85c4e12d43985384bcabac91537eb474841ca30a21d8efa4e",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9387/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9387/artclView.do",
+      "id": "uhs-theology-e95f97bff0f5f076",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-05-21",
+      "currentPostedAt": "2026-05-21",
+      "repostedAt": null
+    },
+    {
+      "title": "[서울/중구용산] 상동교회 담임목사 청빙 공고(수정)",
+      "church": "상동교회",
+      "churchURL": "",
+      "family": "감리교",
+      "denomination": "기독교대한감리회",
+      "region": "서울",
+      "district": "",
+      "roles": [
+        "담임목사"
+      ],
+      "workTypes": [],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-07-29",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "상동교회 · 서울 · 기독교대한감리회 · 담임목사",
+      "evidence": {
+        "denomination": {
+          "value": "기독교대한감리회",
+          "text": "기독교대한감리회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "region": {
+          "value": "서울",
+          "text": " [서울/중구용산] 상동교회 담임목사 청빙 공고(수정)",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "상동교회",
+          "text": "상동교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "담임목사"
+          ],
+          "text": "[서울/중구용산] 상동교회 담임목사 청빙 공고(수정) ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [],
+      "bodyHash": "f9c61b53a1da5641cd2ff4cf6cedae18803c7c93d941dffb25750f2e30b23a5a",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9467/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9467/artclView.do",
+      "id": "uhs-theology-ea09bf4ac5961016",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-07-29",
+      "currentPostedAt": "2026-07-29",
+      "repostedAt": null
+    },
+    {
+      "title": "[충청/서산]서산제일교회에서 사역자를 모십니다.(수련목회자, 전임&파트전도사, 간사)",
+      "church": "서산제일교회",
+      "churchURL": "",
+      "family": "미확인",
+      "denomination": "미확인",
+      "region": "미확인",
+      "district": "",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [
+        "파트타임",
+        "전임"
+      ],
+      "fields": [],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-07-28",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "서산제일교회 · 미확인 · 미확인 · 전도사 · 파트타임 · 전임",
+      "evidence": {
+        "church": {
+          "value": "서산제일교회",
+          "text": "서산제일교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "[충청/서산]서산제일교회에서 사역자를 모십니다.(수련목회자, 전임&파트전도사, 간사) ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "workTypes": {
+          "value": [
+            "파트타임",
+            "전임"
+          ],
+          "text": "[충청/서산]서산제일교회에서 사역자를 모십니다.(수련목회자, 전임&파트전도사, 간사) ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [
+        "교단 미명시",
+        "지역 미명시"
+      ],
+      "bodyHash": "b017de4ce8c011d345da06e4628443d8e31f8f86131ef45f8fefa14ce6a8140c",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9464/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9464/artclView.do",
+      "id": "uhs-theology-fa9898ff6c4a964b",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-07-28",
+      "currentPostedAt": "2026-07-28",
+      "repostedAt": null
+    },
+    {
+      "title": "[경기/평택북] 드림교회에서 영아부 전도사님을 모십니다.",
+      "church": "드림교회",
+      "churchURL": "",
+      "family": "감리교",
+      "denomination": "기독교대한감리회",
+      "region": "경기",
+      "district": "",
+      "roles": [
+        "전도사"
+      ],
+      "workTypes": [
+        "파트타임"
+      ],
+      "fields": [
+        "어린이"
+      ],
+      "qualifications": "원문에서 확인",
+      "compensation": "미기재·원문 확인",
+      "schedule": "미기재·원문 확인",
+      "housing": "미기재·원문 확인",
+      "applicationMethod": "원문 접수 안내에서 확인",
+      "deadline": "",
+      "deadlineText": "미기재",
+      "postedAt": "2026-10-13",
+      "sourceModifiedAt": null,
+      "status": "open",
+      "summary": "드림교회 · 경기 · 기독교대한감리회 · 전도사 · 파트타임",
+      "evidence": {
+        "denomination": {
+          "value": "기독교대한감리회",
+          "text": "기독교대한감리회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "region": {
+          "value": "경기",
+          "text": " [경기/평택북] 드림교회에서 영아부 전도사님을 모십니다.",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "church": {
+          "value": "드림교회",
+          "text": "드림교회",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "roles": {
+          "value": [
+            "전도사"
+          ],
+          "text": "[경기/평택북] 드림교회에서 영아부 전도사님을 모십니다. 1) 인원 : 파트 1명2) 담당부서 : 영아부(1~3세)3) 나이: 33-55세 3. 지원자격:1) 기독교대한감리회 소속 또는 타교단 소속 전도사2) 감리교계통의 신학대학원 졸업자 또는 졸업예정자3) 타교단 정규 ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "workTypes": {
+          "value": [
+            "파트타임"
+          ],
+          "text": "[경기/평택북] 드림교회에서 영아부 전도사님을 모십니다. 1) 인원 : 파트 1명2) 담당부서 : 영아부(1~3세)3) 나이: 33-55세 3. 지원자격:1) 기독교대한감리회 소속 또는 타교단 소속 전도사2) 감리교계통의 신학대학원 졸업자 또는 졸업예정자3) 타교단 정규 ",
+          "basis": "공식 RSS 원문에 명시"
+        },
+        "fields": {
+          "value": [
+            "어린이"
+          ],
+          "text": "[경기/평택북] 드림교회에서 영아부 전도사님을 모십니다. 1) 인원 : 파트 1명2) 담당부서 : 영아부(1~3세)3) 나이: 33-55세 3. 지원자격:1) 기독교대한감리회 소속 또는 타교단 소속 전도사2) 감리교계통의 신학대학원 졸업자 또는 졸업예정자3) 타교단 정규 ",
+          "basis": "공식 RSS 원문에 명시"
+        }
+      },
+      "reviewReasons": [],
+      "bodyHash": "b20a218e1b0a016249660959fe04b878c37b25f7d5e13b8ad2e0436521e12ef2",
+      "reviewRequired": false,
+      "sourceId": "uhs-theology",
+      "sourceURL": "https://www.uhs.ac.kr/bbs/gsthe/183/9626/artclView.do",
+      "sourceID": "https://www.uhs.ac.kr/bbs/gsthe/183/9626/artclView.do",
+      "id": "uhs-theology-ffd4bb9fd1e2e664",
+      "lastCheckedAt": "2026-12-10T02:34:07+00:00",
+      "firstCollectedAt": "2026-12-08T07:23:24+00:00",
+      "history": [
+        {
+          "at": "2026-12-08T07:23:24+00:00",
+          "kind": "first-collected",
+          "fields": []
+        },
+        {
+          "at": "2026-12-08T08:56:45+00:00",
+          "kind": "source-updated",
+          "fields": [
+            "원문 수정 감지"
+          ]
+        }
+      ],
+      "originalPostedAt": "2026-10-13",
+      "currentPostedAt": "2026-10-13",
+      "repostedAt": null
+    }
+  ],
+  "sourceStates": {
+    "uhs-theology": {
+      "lastAttemptAt": "2026-12-10T02:34:07+00:00",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-10T02:34:07+00:00",
+      "error": null,
+      "lastCount": 40,
+      "httpAccess": "public-rss"
+    },
+    "pck": {
+      "status": "disabled",
+      "reason": "공식 게시판은 확인했으나 현재 서버에서 robots.txt·게시판 연결이 시간 초과되어 수집 조건 검증을 완료하지 못했습니다."
+    },
+    "gapck": {
+      "status": "disabled",
+      "reason": "robots.txt의 일반 접근 허용은 확인했습니다. 청빙 게시판의 현재 경로와 재이용 조건·구조는 미확인입니다."
+    },
+    "hapshin": {
+      "status": "disabled",
+      "reason": "robots.txt 확인 요청에서 연결 종료가 발생했습니다."
+    },
+    "daeshin": {
+      "status": "disabled",
+      "reason": "robots.txt가 일반 수집기에 Disallow: /를 지정합니다. 검색엔진 전용 허용을 우리 수집기에 적용하지 않습니다."
+    },
+    "puts": {
+      "status": "disabled",
+      "reason": "robots.txt가 일반 수집기와 /www/board 경로를 차단합니다. 장신은 교단이 아닌 학교 출처입니다."
+    },
+    "kmc": {
+      "status": "disabled",
+      "reason": "robots.txt의 검색용 신호와 별개로 구인 게시판은 HTTP 403입니다. 이용약관의 승인 없는 이용·유포 제한도 확인했습니다."
+    },
+    "kehc": {
+      "status": "disabled",
+      "reason": "공개 게시판과 robots.txt는 확인했습니다. 이용약관에 사전 승낙 없는 제3자 정보 제공 제한이 있어 자동 재게시를 활성화하지 않습니다."
+    },
+    "prok": {
+      "status": "disabled",
+      "reason": "robots.txt에 AI 사용자·검색 봇 차단이 명시되어 있어 이 작업에서 자동 연결을 보류합니다."
+    }
+  },
+  "lastRun": {
+    "at": "2026-12-10T02:34:07+00:00",
+    "new": 0,
+    "changed": 0,
+    "errors": [],
+    "enabled": 1,
+    "collected": 40
+  }
+}

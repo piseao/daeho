@@ -1,0 +1,10 @@
+import {matches,sortJobs,STATUS_NAMES} from './model.mjs';
+const form=document.querySelector('#job-filters'),data=JSON.parse(document.querySelector('#job-data').textContent),cards=new Map([...document.querySelectorAll('[data-job]')].map(e=>[e.dataset.job,e])),list=document.querySelector('#job-list'),count=document.querySelector('#job-count');
+const names=['q','region','district','family','denomination','role','work','field','status','sort'];
+const key='sdnf-job-preferences-v1';
+function restore(params){for(const name of names){const value=params.get(name);if(value!==null&&form.elements[name])form.elements[name].value=value;}}
+function apply(update=true){const values=Object.fromEntries(new FormData(form));const f={...values,status:Object.entries(STATUS_NAMES).find(([,v])=>v===values.status)?.[0]||''};let n=0;for(const j of sortJobs(data,values.sort)){const el=cards.get(j.id);el.hidden=!matches(j,f);if(!el.hidden)n++;list.append(el);}document.querySelector('#job-empty').hidden=n>0;count.textContent=n+'건 · 모집 중인 공고를 먼저 표시합니다.';if(update){const q=new URLSearchParams();for(const name of names)if(values[name]&&!(name==='sort'&&values[name]==='latest'))q.set(name,values[name]);history.replaceState(null,'','/jobs/'+(q.size?'?'+q:''));}}
+if(location.search)restore(new URLSearchParams(location.search));else try{const saved=JSON.parse(localStorage.getItem(key)||'null');if(saved)restore(new URLSearchParams(saved));}catch{}
+apply(false);form.addEventListener('submit',e=>{e.preventDefault();apply();});form.addEventListener('change',apply.bind(null,true));form.addEventListener('reset',()=>queueMicrotask(()=>apply()));
+document.querySelector('#save-job-filters').addEventListener('click',()=>{try{localStorage.setItem(key,JSON.stringify([...new FormData(form)]));count.textContent='관심 조건을 이 브라우저에 저장했습니다. 다음 방문 때 적용합니다.';}catch{count.textContent='저장할 수 없습니다. 현재 검색 주소를 복사해 사용할 수 있습니다.';}});
+document.querySelector('#clear-job-filters').addEventListener('click',()=>{try{localStorage.removeItem(key);}catch{}count.textContent='이 브라우저의 저장 조건을 삭제했습니다.';});

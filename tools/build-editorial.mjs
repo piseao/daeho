@@ -8,4 +8,5 @@ for(const [path,content] of Object.entries(buildFiles(d))){
  await writeFile(url,content);
 }
 await import("./build-classic-sermons.mjs");
+await import("./build-jobs.mjs");
 console.log("Editorial pages built. Existing walk and journey untouched.");
