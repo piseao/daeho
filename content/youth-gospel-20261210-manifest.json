@@ -1,0 +1,408 @@
+{
+  "series": "youth-gospel-20261210",
+  "date": "2026-12-10",
+  "count": 20,
+  "editorialStatus": "AI 작성 도움을 받은 설교문 초안 · 사람에 의한 신학 감수 전",
+  "posts": [
+    {
+      "number": 1,
+      "slug": "youth-gospel-01-scripture",
+      "title": "오직 성경: 하나님께서 말씀하십니다",
+      "reference": "디모데후서 3:14–4:5",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 9,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=2+Timothy+3%3A14-4%3A5&version=WEB",
+      "manuscriptCharacters": 3080,
+      "manuscriptSHA256": "f34400280b94b5b45611ad6608da674a8b83912b7c151cce703d27db5eed13c7",
+      "image": "/assets/editorial/grace/Mfp0rnWbn7Q.jpg",
+      "photoCredit": {
+        "photographer": "Tessa Rampersad",
+        "url": "https://unsplash.com/photos/Mfp0rnWbn7Q",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-20"
+      }
+    },
+    {
+      "number": 2,
+      "slug": "youth-gospel-02-christ-alone",
+      "title": "오직 그리스도: 단번에 드리신 완전한 제사",
+      "reference": "히브리서 10:1–18",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 18,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=Hebrews+10%3A1-18&version=WEB",
+      "manuscriptCharacters": 3095,
+      "manuscriptSHA256": "c05b4a7b7f5462c773996a78bbd7ba6221f61abe247e41ed81b6f3348548d746",
+      "image": "/assets/editorial/grace/88ILyifLwBw.jpg",
+      "photoCredit": {
+        "photographer": "Osarugue Igbinoba",
+        "url": "https://unsplash.com/photos/88ILyifLwBw",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-20"
+      }
+    },
+    {
+      "number": 3,
+      "slug": "youth-gospel-03-grace-alone",
+      "title": "오직 은혜: 자비하심을 따라 우리를 구원하셨습니다",
+      "reference": "디도서 3:3–7",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 5,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=Titus+3%3A3-7&version=WEB",
+      "manuscriptCharacters": 3291,
+      "manuscriptSHA256": "fb53ebd9572220da9058e22a525dd60cd30b52449aea22409d727d6f5b9a5f97",
+      "image": "/assets/editorial/grace/laxYMoauZM0.jpg",
+      "photoCredit": {
+        "photographer": "Birgit Steven-Lahno",
+        "url": "https://unsplash.com/photos/laxYMoauZM0",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-20"
+      }
+    },
+    {
+      "number": 4,
+      "slug": "youth-gospel-04-faith-alone",
+      "title": "오직 믿음: 경건한 이력이 아닌 그리스도의 의",
+      "reference": "로마서 3:21–28",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 8,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=Romans+3%3A21-28&version=WEB",
+      "manuscriptCharacters": 3105,
+      "manuscriptSHA256": "8e46911b5a5ac1b7da9d321d57bf7c4fe7b907a79c5ee7d5f0348d1981a1e089",
+      "image": "/assets/editorial/grace/qhnVF1K3lnk.jpg",
+      "photoCredit": {
+        "photographer": "Christopher Stites",
+        "url": "https://unsplash.com/photos/qhnVF1K3lnk",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-20"
+      }
+    },
+    {
+      "number": 5,
+      "slug": "youth-gospel-05-glory-to-god",
+      "title": "오직 하나님께 영광: 구원은 주님에게서 나와 주님께 돌아갑니다",
+      "reference": "로마서 11:33–36",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 4,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=Romans+11%3A33-36&version=WEB",
+      "manuscriptCharacters": 3227,
+      "manuscriptSHA256": "04f10b9f937552864e913385acd498e294c696f39a907e03644c75f4903a53bc",
+      "image": "/assets/editorial/grace/STI61Ubba4Q.jpg",
+      "photoCredit": {
+        "photographer": "Pascal Bullan",
+        "url": "https://unsplash.com/photos/STI61Ubba4Q",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-20"
+      }
+    },
+    {
+      "number": 6,
+      "slug": "youth-gospel-06-holy-god",
+      "title": "거룩하신 하나님 앞에서 죄인이 받는 은혜",
+      "reference": "이사야 6:1–7",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 7,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=Isaiah+6%3A1-7&version=WEB",
+      "manuscriptCharacters": 3136,
+      "manuscriptSHA256": "20f5325954afc5b20ef24974e7eec36a0cfa050da3740dfba139b0cbbe01a20b",
+      "image": "/assets/editorial/grace/FHdn8X10h0E.jpg",
+      "photoCredit": {
+        "photographer": "Pascal Debrunner",
+        "url": "https://unsplash.com/photos/FHdn8X10h0E",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-20"
+      }
+    },
+    {
+      "number": 7,
+      "slug": "youth-gospel-07-substitution",
+      "title": "우리를 대신하여: 고난받는 종의 십자가",
+      "reference": "이사야 52:13–53:12",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 15,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=Isaiah+52%3A13-53%3A12&version=WEB",
+      "manuscriptCharacters": 3243,
+      "manuscriptSHA256": "75cc3f892455be02d2b647b37faf246a4259da5e55add88b63389e20a9ee740a",
+      "image": "/assets/editorial/grace/7c4Gxa6598I.jpg",
+      "photoCredit": {
+        "photographer": "Marek Piwnicki",
+        "url": "https://unsplash.com/photos/7c4Gxa6598I",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-20"
+      }
+    },
+    {
+      "number": 8,
+      "slug": "youth-gospel-08-incarnation",
+      "title": "말씀이 육신이 되셨습니다: 우리 가운데 오신 하나님",
+      "reference": "요한복음 1:1–18",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 18,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=John+1%3A1-18&version=WEB",
+      "manuscriptCharacters": 3037,
+      "manuscriptSHA256": "96a2f26428a96febaf40b2974f47f69088e920d24f5aadfec766880d8ffc4e4f",
+      "image": "/assets/editorial/grace/LdfBY434ZIs.jpg",
+      "photoCredit": {
+        "photographer": "Pascal Debrunner",
+        "url": "https://unsplash.com/photos/LdfBY434ZIs",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-20"
+      }
+    },
+    {
+      "number": 9,
+      "slug": "youth-gospel-09-resurrection",
+      "title": "그리스도께서 살아나셨습니다: 죽음을 이기신 복음",
+      "reference": "고린도전서 15:1–28",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 28,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A1-28&version=WEB",
+      "manuscriptCharacters": 3184,
+      "manuscriptSHA256": "ccec8421c3ce0b8f9c909b7c573c0d33bb2902245e4585679cab45addc0f95ad",
+      "image": "/assets/editorial/grace/M5_OoIFhR60.jpg",
+      "photoCredit": {
+        "photographer": "Kate Utkina",
+        "url": "https://unsplash.com/photos/M5_OoIFhR60",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-20"
+      }
+    },
+    {
+      "number": 10,
+      "slug": "youth-gospel-10-new-birth",
+      "title": "거듭나야 합니다: 성령께서 주시는 새 생명",
+      "reference": "요한복음 3:1–21",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 21,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=John+3%3A1-21&version=WEB",
+      "manuscriptCharacters": 3080,
+      "manuscriptSHA256": "8d4a5b0d5bd51f3443ebb2067aeae1d6a1f9efb45b1d5aba74e63578fa2e2f68",
+      "image": "/assets/editorial/grace/HRvtRPxDSwY.jpg",
+      "photoCredit": {
+        "photographer": "scott clark",
+        "url": "https://unsplash.com/photos/HRvtRPxDSwY",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-20"
+      }
+    },
+    {
+      "number": 11,
+      "slug": "youth-gospel-11-union-with-christ",
+      "title": "그리스도와 함께 죽고 살아난 사람",
+      "reference": "로마서 6:1–14",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 14,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=Romans+6%3A1-14&version=WEB",
+      "manuscriptCharacters": 3146,
+      "manuscriptSHA256": "5b0685dcb8283658bcef9010a0b7cf60257e6f1e04f6e32f7def28173f6ebc4e",
+      "image": "/assets/editorial/ai-it/2c4Dx-zClCY.jpg",
+      "photoCredit": {
+        "photographer": "Paulo Mateus Oliveira Guerra",
+        "url": "https://unsplash.com/photos/2c4Dx-zClCY",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-20"
+      }
+    },
+    {
+      "number": 12,
+      "slug": "youth-gospel-12-adoption",
+      "title": "하나님의 자녀: 아들을 보내시고 성령을 보내셨습니다",
+      "reference": "갈라디아서 4:1–7",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 7,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=Galatians+4%3A1-7&version=WEB",
+      "manuscriptCharacters": 3180,
+      "manuscriptSHA256": "84604daf4bbb4e9248bc9a277c278ca5e8ad35f333876745927ea2b68d661f28",
+      "image": "/assets/editorial/ai-it/wVmChtn3SW4.jpg",
+      "photoCredit": {
+        "photographer": "Alexander Lunyov",
+        "url": "https://unsplash.com/photos/wVmChtn3SW4",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-20"
+      }
+    },
+    {
+      "number": 13,
+      "slug": "youth-gospel-13-kingdom-at-hand",
+      "title": "하나님 나라가 가까이 왔습니다: 왕의 복음을 믿으십시오",
+      "reference": "마가복음 1:14–20",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 7,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=Mark+1%3A14-20&version=WEB",
+      "manuscriptCharacters": 3155,
+      "manuscriptSHA256": "c278aa6a98180cd53eb78ec89e934f76d65b31845445a33027858f33c1d4a8aa",
+      "image": "/assets/editorial/ai-it/Hc2A7fn8_7g.jpg",
+      "photoCredit": {
+        "photographer": "Petra Reid",
+        "url": "https://unsplash.com/photos/Hc2A7fn8_7g",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-20"
+      }
+    },
+    {
+      "number": 14,
+      "slug": "youth-gospel-14-son-kingdom",
+      "title": "사랑하시는 아들의 나라로 옮기셨습니다",
+      "reference": "골로새서 1:13–23",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 11,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=Colossians+1%3A13-23&version=WEB",
+      "manuscriptCharacters": 3139,
+      "manuscriptSHA256": "9b75d1aef7261594418039fa0261ba6090cc887b34d421f1e2f20e6d3599fde9",
+      "image": "/assets/editorial/ai-it/uTG1YKVZRzw.jpg",
+      "photoCredit": {
+        "photographer": "Dmytro Bayer",
+        "url": "https://unsplash.com/photos/uTG1YKVZRzw",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-20"
+      }
+    },
+    {
+      "number": 15,
+      "slug": "youth-gospel-15-new-covenant",
+      "title": "새 언약: 하나님께서 죄를 용서하고 마음에 말씀을 새기십니다",
+      "reference": "예레미야 31:31–34",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 4,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=Jeremiah+31%3A31-34&version=WEB",
+      "manuscriptCharacters": 3204,
+      "manuscriptSHA256": "ec45c01196c90d5a8dd3331bf0e58e62a70a493b5ddba43a0b0c76f7666ccd7e",
+      "image": "/assets/editorial/ai-it/YLMnqzvXyhU.jpg",
+      "photoCredit": {
+        "photographer": "Rod Long",
+        "url": "https://unsplash.com/photos/YLMnqzvXyhU",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-20"
+      }
+    },
+    {
+      "number": 16,
+      "slug": "youth-gospel-16-good-shepherd",
+      "title": "선한 목자: 자기 양을 위하여 생명을 주시는 주님",
+      "reference": "요한복음 10:11–30",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 20,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=John+10%3A11-30&version=WEB",
+      "manuscriptCharacters": 3244,
+      "manuscriptSHA256": "787a9ecf437973089ce45c021902d21bce70d1fd3253ba2d1e76e4ca59b41296",
+      "image": "/assets/editorial/ai-it/bziUIonXyI4.jpg",
+      "photoCredit": {
+        "photographer": "Agnese Rudzīte",
+        "url": "https://unsplash.com/photos/bziUIonXyI4",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-20"
+      }
+    },
+    {
+      "number": 17,
+      "slug": "youth-gospel-17-no-condemnation",
+      "title": "누가 정죄하겠습니까: 죽고 살아나 중보하시는 그리스도",
+      "reference": "로마서 8:31–39",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 9,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=Romans+8%3A31-39&version=WEB",
+      "manuscriptCharacters": 3229,
+      "manuscriptSHA256": "cbc14ad6655e94e5791173642682fd656b4e82ef7d959877291c02bf0b1b55e5",
+      "image": "/assets/editorial/practical/txC0ew7AyE8.jpg",
+      "photoCredit": {
+        "photographer": "Birgit Steven-Lahno",
+        "url": "https://unsplash.com/photos/txC0ew7AyE8",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-20"
+      }
+    },
+    {
+      "number": 18,
+      "slug": "youth-gospel-18-repentance-mercy",
+      "title": "죄인에게 자비를 베푸소서: 자기 의를 버리는 회개",
+      "reference": "누가복음 18:9–14",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 6,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=Luke+18%3A9-14&version=WEB",
+      "manuscriptCharacters": 3424,
+      "manuscriptSHA256": "814a8d5d7bc9b1468437cf57c89efdf91911321705243ecc95b7c4560310f404",
+      "image": "/assets/editorial/practical/ZQ_lU6Use-A.jpg",
+      "photoCredit": {
+        "photographer": "Ilya Sosyniuk",
+        "url": "https://unsplash.com/photos/ZQ_lU6Use-A",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-20"
+      }
+    },
+    {
+      "number": 19,
+      "slug": "youth-gospel-19-gospel-church",
+      "title": "말씀이 교회를 세웁니다: 십자가와 부활을 선포하는 공동체",
+      "reference": "사도행전 2:22–42",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 21,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=Acts+2%3A22-42&version=WEB",
+      "manuscriptCharacters": 3156,
+      "manuscriptSHA256": "2625eb450ad8175b524c338c5bf221c04a93ebd3ff61e746ce50f7daf2596968",
+      "image": "/assets/editorial/mission-20261123/MNMNZu13oWM.jpg",
+      "photoCredit": {
+        "photographer": "Wolfgang Hasselmann",
+        "url": "https://unsplash.com/photos/MNMNZu13oWM",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-23"
+      }
+    },
+    {
+      "number": 20,
+      "slug": "youth-gospel-20-new-creation",
+      "title": "보라, 만물을 새롭게 하십니다: 하나님 나라의 완성",
+      "reference": "요한계시록 21:1–8; 22:1–5",
+      "verifiedOn": "2026-12-10",
+      "translation": "World English Bible",
+      "translationLicense": "Public Domain",
+      "verseCount": 13,
+      "scriptureURL": "https://www.biblegateway.com/passage/?search=Revelation+21%3A1-8%3B+Revelation+22%3A1-5&version=WEB",
+      "manuscriptCharacters": 3333,
+      "manuscriptSHA256": "be57225a4bd06c6faeb83c90a68ce96db94e5dd155bf305294c5c7cd370e970f",
+      "image": "/assets/editorial/mission-20261123/jNYcshk90Qg.jpg",
+      "photoCredit": {
+        "photographer": "Regard Vrai IDF",
+        "url": "https://unsplash.com/photos/jNYcshk90Qg",
+        "license": "https://unsplash.com/license",
+        "verifiedOn": "2026-11-23"
+      }
+    }
+  ]
+}
