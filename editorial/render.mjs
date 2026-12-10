@@ -1,7 +1,7 @@
 import { classicHome, classicArchive, classicPaths } from './classic-sermons.mjs';
 import { missionGuide } from './digital-mission.mjs';
 export const ORIGIN='https://sodonotfear.com';
-export const categories=['AI·IT 선교','홈페이지 제작','AI 교육','운영 노하우','선교 현장','신앙과 일상','함께하는 기도','성경의 여정','쉼과 묵상','배움과 나눔'];
+export const categories=defaultCategories;
 export const defaultNav=[{label:'이야기',url:'/stories/'},{label:'함께 거닐다',url:'/walk/'},{label:'예수님의 발자취',url:'/journey/'},{label:'예배',url:'/worship/'},{label:'배움과 나눔',url:'/learn/'},{label:'우리의 고백',url:'/about/'}];
 export const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function safeURL(s){if(typeof s!=='string'||/[\s\\\u0000-\u001f]/.test(s))return '';if(/^\/(?!\/)/.test(s)||/^#[a-zA-Z0-9_-]+$/.test(s))return s;try{const u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password?s:'';}catch{return '';}}
@@ -26,7 +26,7 @@ export function validate(d){const errors=[];const str=(v,name,max=10000)=>{if(ty
 function nav(d){return magazineHeader(d);}
 function footer(){return magazineFooter();}
 export function shell(d,title,desc,path,body,image=d.settings.heroImage,extra=''){return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(title)} | SO DO NOT FEAR</title><meta name="description" content="${escape(desc)}"><meta name="theme-color" content="#f8f7f3"><meta name="naver-site-verification" content="90a71179b111dd3c55d1baa24fe77d1b9d9706e1"><meta name="google-site-verification" content="JJe_kR4Po0XtktfA4Ueo1ctwApZzludMs4xIx9BEOnQ"><link rel="canonical" href="${ORIGIN}${path}"><meta property="og:title" content="${escape(title)}"><meta property="og:description" content="${escape(desc)}"><meta property="og:url" content="${ORIGIN}${path}"><meta property="og:type" content="${extra?'article':'website'}"><meta property="og:image" content="${escape(image.startsWith('/')?ORIGIN+image:image)}"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/assets/logo-sdnf.svg"><link rel="stylesheet" href="${STYLESHEET_URL}">${extra}</head><body class="magazine-home"><a class="skip" href="#main">본문 바로가기</a>${nav(d)}<main id="main" class="mag-main">${body}</main>${footer(d)}<script type="module" src="${SCRIPT_URL}"></script></body></html>`;}
-function graceSeries(d){const posts=d.posts.filter(p=>p.published&&p.category==='디지털 선교와 은혜');if(!posts.length)return '';return `<section class="section prose" aria-labelledby="grace-series"><h2 id="grace-series">디지털 선교와 은혜: 개혁주의 관점으로 읽는 연재</h2><p>은혜로 시작해 말씀과 기도, 지역교회와 이웃을 향한 섬김으로 이어지는 길을 생각합니다.</p><ol>${posts.map(p=>`<li>${link('/stories/'+p.slug+'/',p.title)}</li>`).join('')}</ol></section>`;}
+function graceSeries(d){const posts=d.posts.filter(p=>p.published&&isGraceSeries(p));if(!posts.length)return '';return `<section class="section prose" aria-labelledby="grace-series"><h2 id="grace-series">디지털 선교와 은혜: 개혁주의 관점으로 읽는 연재</h2><p>은혜로 시작해 말씀과 기도, 지역교회와 이웃을 향한 섬김으로 이어지는 길을 생각합니다.</p><ol>${posts.map(p=>`<li>${link('/stories/'+p.slug+'/',p.title)}</li>`).join('')}</ol></section>`;}
 function photoCredit(p){const c=p.photoCredit;if(!c)return '';return ` · 자료 사진: ${escape(c.photographer)} / ${link(c.url,'Unsplash')} · ${link('https://unsplash.com/license','Unsplash License')}`;}
 function card(p){return `<article class="story-card" data-category="${escape(p.category)}" data-search="${escape([p.title,p.summary,p.category].join(' ').toLowerCase())}"><a class="card-photo" href="/stories/${p.slug}/">${img(p.image,p.alt)}<span class="photo-arrow" aria-hidden="true">↗</span></a><p class="eyebrow">${escape(p.category)}</p><h3><a href="/stories/${p.slug}/">${escape(p.title)}</a></h3><p class="card-summary">${escape(p.summary)}</p><span class="card-date">${escape(p.date.replaceAll('-','.'))}</span></article>`;}
 export function home(d){return magazineHome(d);}
@@ -39,4 +39,4 @@ export function buildFiles(d,previousSlugs=[]){const errors=validate(d);if(error
 import { magazineHome, magazineHeader, magazineFooter } from "./magazine-home.mjs";
 import { finalizePage } from "./finalize.mjs";
 import { STYLESHEET_URL, SCRIPT_URL } from "./assets.mjs";
-import { getCategories, columnPosts, changeCategory, removeCategory } from "./catalog.mjs";
+import { defaultCategories, isGraceSeries, getCategories, columnPosts, changeCategory, removeCategory } from "./catalog.mjs";

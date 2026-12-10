@@ -2,8 +2,9 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {buildFiles} from '../editorial/render.mjs';
 import {publish} from '../admin/publisher.mjs';
+import {isGraceSeries} from '../editorial/catalog.mjs';
 const d=JSON.parse(await readFile(new URL('../content/editorial.json',import.meta.url),'utf8'));
-const series=d.posts.filter(p=>p.category==='디지털 선교와 은혜');
+const series=d.posts.filter(isGraceSeries);
 assert.ok(series.length>=10);assert.equal(new Set(series.map(p=>p.image)).size,series.length);
 for(const p of series){const jpg=await readFile(new URL('..'+p.image,import.meta.url));assert.equal(jpg.readUInt16BE(0),0xffd8);assert.ok(p.body.includes('함께 읽을 성경'));assert.ok(p.photoCredit.photographer);}
 const before=structuredClone(d),after=structuredClone(d);

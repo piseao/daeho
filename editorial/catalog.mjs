@@ -1,4 +1,5 @@
-export const defaultCategories=['AI·IT 선교','홈페이지 제작','AI 교육','운영 노하우','선교 현장','신앙과 일상','함께하는 기도','성경의 여정','쉼과 묵상','배움과 나눔'];
+export const defaultCategories=['디지털 선교','홈페이지·운영','배움과 나눔','선교 현장','신앙·묵상','청년 설교'];
+export const isGraceSeries=p=>p.series==='digital-mission-grace'||p.category==='디지털 선교와 은혜';
 export const getCategories=d=>d.categories??defaultCategories;
 const excluded=new Set(['our-confession','we-pray-together','bethlehem-night','a-place-to-rest']);
 export const columnPosts=d=>d.posts.filter(p=>p.published&&!excluded.has(p.slug));
