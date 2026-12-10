@@ -1,0 +1,1219 @@
+{
+  "fetchedOn": "2026-12-10",
+  "total": 62,
+  "items": [
+    {
+      "id": 4748,
+      "title": "The Seed of the Woman, and the Seed of the Serpent",
+      "subtitle": "Gen. 3:15",
+      "kind": "sermon",
+      "number": 1,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Gen.3.15",
+        "label": "Genesis 3:15"
+      },
+      "word_count": 7482,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-seed-of-the-woman-and-the-seed-of-the-serpent/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-seed-of-the-woman-and-the-seed-of-the-serpent"
+    },
+    {
+      "id": 4749,
+      "title": "Walking with God",
+      "subtitle": "Gen. 5:24",
+      "kind": "sermon",
+      "number": 2,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Gen.5.24",
+        "label": "Genesis 5:24"
+      },
+      "word_count": 7007,
+      "url": "https://thesermonarchive.org/sermons/whitefield/walking-with-god/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/walking-with-god"
+    },
+    {
+      "id": 4750,
+      "title": "Abraham's Offering Up His Son Isaac",
+      "subtitle": "Gen. 22:1-2",
+      "kind": "sermon",
+      "number": 3,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Gen.22.1-Gen.22.2",
+        "label": "Genesis 22:1–2"
+      },
+      "word_count": 5771,
+      "url": "https://thesermonarchive.org/sermons/whitefield/abrahams-offering-up-his-son-isaac/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/abrahams-offering-up-his-son-isaac"
+    },
+    {
+      "id": 4751,
+      "title": "The Great Duty of Family Religion",
+      "subtitle": "Joshua 24:15",
+      "kind": "sermon",
+      "number": 4,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Josh.24.15",
+        "label": "Joshua 24:15"
+      },
+      "word_count": 5124,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-great-duty-of-family-religion/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-great-duty-of-family-religion"
+    },
+    {
+      "id": 4754,
+      "title": "Thankfulness for Mercies Received, a Necessary Duty",
+      "subtitle": "Rev. 5:12",
+      "kind": "sermon",
+      "number": 7,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Rev.5.12",
+        "label": "Revelation 5:12"
+      },
+      "word_count": 4999,
+      "url": "https://thesermonarchive.org/sermons/whitefield/thankfulness-for-mercies-received-a-necessary-duty/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/thankfulness-for-mercies-received-a-necessary-duty"
+    },
+    {
+      "id": 4755,
+      "title": "The Necessity and Benefits of Religious Society",
+      "subtitle": "Eccles. 4:9-12",
+      "kind": "sermon",
+      "number": 8,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Eccl.4.9-Eccl.4.12",
+        "label": "Ecclesiastes 4:9–12"
+      },
+      "word_count": 6052,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-necessity-and-benefits-of-religious-society/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-necessity-and-benefits-of-religious-society"
+    },
+    {
+      "id": 4756,
+      "title": "The Folly and Danger of Being Not Righteous Enough",
+      "subtitle": "Eccles. 7:16",
+      "kind": "sermon",
+      "number": 9,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Eccl.7.16",
+        "label": "Ecclesiastes 7:16"
+      },
+      "word_count": 7492,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-folly-and-danger-of-being-not-righteous-enough/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-folly-and-danger-of-being-not-righteous-enough"
+    },
+    {
+      "id": 4757,
+      "title": "A Preservative Against Unsettled Notions, and Want of Principles, in Regard to Righteousness and Christian Perfection Being a More Particular Answer to Doctor Trapp's Four Sermons Upon the Same Text",
+      "subtitle": "Eccles. 7:16",
+      "kind": "sermon",
+      "number": 10,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Eccl.7.16",
+        "label": "Ecclesiastes 7:16"
+      },
+      "word_count": 6851,
+      "url": "https://thesermonarchive.org/sermons/whitefield/a-preservative-against-unsettled-notions-and-want-of-principles-in-regard-to-rig/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/a-preservative-against-unsettled-notions-and-want-of-principles-in-regard-to-rig"
+    },
+    {
+      "id": 4758,
+      "title": "The Benefits of an Early Piety",
+      "subtitle": null,
+      "kind": "sermon",
+      "number": 11,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": null,
+      "word_count": 4288,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-benefits-of-an-early-piety/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-benefits-of-an-early-piety"
+    },
+    {
+      "id": 4759,
+      "title": "Christ the Believer's Husband",
+      "subtitle": "Is. 54:5",
+      "kind": "sermon",
+      "number": 12,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Isa.54.5",
+        "label": "Isaiah 54:5"
+      },
+      "word_count": 10158,
+      "url": "https://thesermonarchive.org/sermons/whitefield/christ-the-believers-husband/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/christ-the-believers-husband"
+    },
+    {
+      "id": 4760,
+      "title": "The Potter and the Clay",
+      "subtitle": "Jer. 18:1-6",
+      "kind": "sermon",
+      "number": 13,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Jer.18.1-Jer.18.6",
+        "label": "Jeremiah 18:1–6"
+      },
+      "word_count": 7587,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-potter-and-the-clay/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-potter-and-the-clay"
+    },
+    {
+      "id": 4752,
+      "title": "Christ the Best Husband: Or an Earnest Invitation to Young Women to Come and See Christ Preached to a Society of Young Women, in Fetter-Lane",
+      "subtitle": "Ps 14:10-11",
+      "kind": "sermon",
+      "number": 14,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Ps.14.10-Ps.14.11",
+        "label": "Psalms 14:10–11"
+      },
+      "word_count": 5485,
+      "url": "https://thesermonarchive.org/sermons/whitefield/christ-the-best-husband-or-an-earnest-invitation-to-young-women-to-come-and-see/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/christ-the-best-husband-or-an-earnest-invitation-to-young-women-to-come-and-see"
+    },
+    {
+      "id": 4761,
+      "title": "The Lord Our Righteousness",
+      "subtitle": "Jer. 23:6",
+      "kind": "sermon",
+      "number": 14,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Jer.23.6",
+        "label": "Jeremiah 23:6"
+      },
+      "word_count": 7416,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-lord-our-righteousness/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-lord-our-righteousness"
+    },
+    {
+      "id": 4762,
+      "title": "The Righteousness of Christ, an Everlasting Righteousness",
+      "subtitle": "Daniel 9:24",
+      "kind": "sermon",
+      "number": 15,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Dan.9.24",
+        "label": "Daniel 9:24"
+      },
+      "word_count": 6398,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-righteousness-of-christ-an-everlasting-righteousness/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-righteousness-of-christ-an-everlasting-righteousness"
+    },
+    {
+      "id": 4763,
+      "title": "The Observation of the Birth of Christ, the Duty of All Christians; Or the True Way of Keeping Christmas",
+      "subtitle": "Matthew 1:21",
+      "kind": "sermon",
+      "number": 16,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Matt.1.21",
+        "label": "Matthew 1:21"
+      },
+      "word_count": 4091,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-observation-of-the-birth-of-christ-the-duty-of-all-christians-or-the-true-wa/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-observation-of-the-birth-of-christ-the-duty-of-all-christians-or-the-true-wa"
+    },
+    {
+      "id": 4764,
+      "title": "The Temptation of Christ",
+      "subtitle": "Matthew 4:1–11",
+      "kind": "sermon",
+      "number": 17,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Matt.4.1-Matt.4.11",
+        "label": "Matthew 4:1–11"
+      },
+      "word_count": 5812,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-temptation-of-christ/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-temptation-of-christ"
+    },
+    {
+      "id": 4765,
+      "title": "The Heinous Sin of Profane Cursing and Swearing",
+      "subtitle": "Mat. 5:34",
+      "kind": "sermon",
+      "number": 18,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Matt.5.34",
+        "label": "Matthew 5:34"
+      },
+      "word_count": 4357,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-heinous-sin-of-profane-cursing-and-swearing/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-heinous-sin-of-profane-cursing-and-swearing"
+    },
+    {
+      "id": 4766,
+      "title": "Christ the Support of the Tempted",
+      "subtitle": "Mat. 6:13",
+      "kind": "sermon",
+      "number": 19,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Matt.6.13",
+        "label": "Matthew 6:13"
+      },
+      "word_count": 4668,
+      "url": "https://thesermonarchive.org/sermons/whitefield/christ-the-support-of-the-tempted/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/christ-the-support-of-the-tempted"
+    },
+    {
+      "id": 4767,
+      "title": "Worldly Business No Plea for the Neglect of Religion",
+      "subtitle": "Mat. 8:22",
+      "kind": "sermon",
+      "number": 20,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Matt.8.22",
+        "label": "Matthew 8:22"
+      },
+      "word_count": 3416,
+      "url": "https://thesermonarchive.org/sermons/whitefield/worldly-business-no-plea-for-the-neglect-of-religion/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/worldly-business-no-plea-for-the-neglect-of-religion"
+    },
+    {
+      "id": 4768,
+      "title": "Christ the Only Rest for the Weary and Heavy-Laden",
+      "subtitle": "Matthew 11:28",
+      "kind": "sermon",
+      "number": 21,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Matt.11.28",
+        "label": "Matthew 11:28"
+      },
+      "word_count": 4250,
+      "url": "https://thesermonarchive.org/sermons/whitefield/christ-the-only-rest-for-the-weary-and-heavy-laden/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/christ-the-only-rest-for-the-weary-and-heavy-laden"
+    },
+    {
+      "id": 4769,
+      "title": "The Folly and Danger of Parting with Christ for the Pleasures and Profits of Life",
+      "subtitle": "Matthew 8:23–34",
+      "kind": "sermon",
+      "number": 22,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Matt.8.23-Matt.8.34",
+        "label": "Matthew 8:23–34"
+      },
+      "word_count": 6942,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-folly-and-danger-of-parting-with-christ-for-the-pleasures-and-profits-of-lif/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-folly-and-danger-of-parting-with-christ-for-the-pleasures-and-profits-of-lif"
+    },
+    {
+      "id": 4770,
+      "title": "Marks of a True Conversion",
+      "subtitle": "Matthew 18:3",
+      "kind": "sermon",
+      "number": 23,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Matt.18.3",
+        "label": "Matthew 18:3"
+      },
+      "word_count": 7348,
+      "url": "https://thesermonarchive.org/sermons/whitefield/marks-of-a-true-conversion/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/marks-of-a-true-conversion"
+    },
+    {
+      "id": 4771,
+      "title": "What Think Ye of Christ?",
+      "subtitle": "Matthew 22:42",
+      "kind": "sermon",
+      "number": 24,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Matt.22.42",
+        "label": "Matthew 22:42"
+      },
+      "word_count": 8202,
+      "url": "https://thesermonarchive.org/sermons/whitefield/what-think-ye-of-christ/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/what-think-ye-of-christ"
+    },
+    {
+      "id": 4772,
+      "title": "The Wise and Foolish Virgins",
+      "subtitle": "Matthew 25:13",
+      "kind": "sermon",
+      "number": 25,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Matt.25.13",
+        "label": "Matthew 25:13"
+      },
+      "word_count": 7998,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-wise-and-foolish-virgins/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-wise-and-foolish-virgins"
+    },
+    {
+      "id": 4773,
+      "title": "“The Eternity of Hell-Torments”",
+      "subtitle": "Matthew 25:46",
+      "kind": "sermon",
+      "number": 26,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Matt.25.46",
+        "label": "Matthew 25:46"
+      },
+      "word_count": 4313,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-eternity-of-hell-torments/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-eternity-of-hell-torments"
+    },
+    {
+      "id": 4774,
+      "title": "Blind Bartimeus",
+      "subtitle": "Mark 10:52",
+      "kind": "sermon",
+      "number": 27,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Mark.10.52",
+        "label": "Mark 10:52"
+      },
+      "word_count": 5821,
+      "url": "https://thesermonarchive.org/sermons/whitefield/blind-bartimeus/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/blind-bartimeus"
+    },
+    {
+      "id": 4775,
+      "title": "Directions How to Hear Sermons",
+      "subtitle": "Luke 8:18",
+      "kind": "sermon",
+      "number": 28,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Luke.8.18",
+        "label": "Luke 8:18"
+      },
+      "word_count": 3432,
+      "url": "https://thesermonarchive.org/sermons/whitefield/directions-how-to-hear-sermons/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/directions-how-to-hear-sermons"
+    },
+    {
+      "id": 4776,
+      "title": "The Extent and Reasonableness of Self-Denial",
+      "subtitle": "Luke 9:23",
+      "kind": "sermon",
+      "number": 29,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Luke.9.23",
+        "label": "Luke 9:23"
+      },
+      "word_count": 4631,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-extent-and-reasonableness-of-self-denial/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-extent-and-reasonableness-of-self-denial"
+    },
+    {
+      "id": 4777,
+      "title": "Christ's Transfiguration",
+      "subtitle": "Luke 9:28–36",
+      "kind": "sermon",
+      "number": 30,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Luke.9.28-Luke.9.36",
+        "label": "Luke 9:28–36"
+      },
+      "word_count": 6379,
+      "url": "https://thesermonarchive.org/sermons/whitefield/christs-transfiguration/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/christs-transfiguration"
+    },
+    {
+      "id": 4778,
+      "title": "The Care of the Soul Urged as the One Thing Needful",
+      "subtitle": "Luke 10:42",
+      "kind": "sermon",
+      "number": 31,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Luke.10.42",
+        "label": "Luke 10:42"
+      },
+      "word_count": 7583,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-care-of-the-soul-urged-as-the-one-thing-needful/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-care-of-the-soul-urged-as-the-one-thing-needful"
+    },
+    {
+      "id": 4779,
+      "title": "A Penitent Heart, the Best New Year's Gift",
+      "subtitle": "Luke 13:3",
+      "kind": "sermon",
+      "number": 32,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Luke.13.3",
+        "label": "Luke 13:3"
+      },
+      "word_count": 6879,
+      "url": "https://thesermonarchive.org/sermons/whitefield/a-penitent-heart-the-best-new-years-gift/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/a-penitent-heart-the-best-new-years-gift"
+    },
+    {
+      "id": 4780,
+      "title": "The Gospel Supper",
+      "subtitle": "Luke 14:22–24",
+      "kind": "sermon",
+      "number": 33,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Luke.14.22-Luke.14.24",
+        "label": "Luke 14:22–24"
+      },
+      "word_count": 6446,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-gospel-supper/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-gospel-supper"
+    },
+    {
+      "id": 4781,
+      "title": "The Pharisee and Publican",
+      "subtitle": "Luke 18:14",
+      "kind": "sermon",
+      "number": 34,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Luke.18.14",
+        "label": "Luke 18:14"
+      },
+      "word_count": 5448,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-pharisee-and-publican/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-pharisee-and-publican"
+    },
+    {
+      "id": 4782,
+      "title": "The Conversion of Zaccheus",
+      "subtitle": "Luke 19:9–10",
+      "kind": "sermon",
+      "number": 35,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Luke.19.9-Luke.19.10",
+        "label": "Luke 19:9–10"
+      },
+      "word_count": 6088,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-conversion-of-zaccheus/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-conversion-of-zaccheus"
+    },
+    {
+      "id": 4783,
+      "title": "The Marriage of Cana",
+      "subtitle": "John 2:11",
+      "kind": "sermon",
+      "number": 36,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "John.2.11",
+        "label": "John 2:11"
+      },
+      "word_count": 6314,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-marriage-of-cana/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-marriage-of-cana"
+    },
+    {
+      "id": 4784,
+      "title": "The Duty of Searching the Scriptures",
+      "subtitle": "John 5:39",
+      "kind": "sermon",
+      "number": 37,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "John.5.39",
+        "label": "John 5:39"
+      },
+      "word_count": 3736,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-duty-of-searching-the-scriptures/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-duty-of-searching-the-scriptures"
+    },
+    {
+      "id": 4785,
+      "title": "The Indwelling of the Spirit, the Common Privilege of All Believers",
+      "subtitle": "John 7:37–39",
+      "kind": "sermon",
+      "number": 38,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "John.7.37-John.7.39",
+        "label": "John 7:37–39"
+      },
+      "word_count": 5561,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-indwelling-of-the-spirit-the-common-privilege-of-all-believers/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-indwelling-of-the-spirit-the-common-privilege-of-all-believers"
+    },
+    {
+      "id": 4786,
+      "title": "The Resurrection of Lazarus",
+      "subtitle": "John 11:43–44",
+      "kind": "sermon",
+      "number": 39,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "John.11.43-John.11.44",
+        "label": "John 11:43–44"
+      },
+      "word_count": 9180,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-resurrection-of-lazarus/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-resurrection-of-lazarus"
+    },
+    {
+      "id": 4787,
+      "title": "The Holy Spirit Convincing the World of Sin, Righteousness, and Judgment",
+      "subtitle": "John 16:8",
+      "kind": "sermon",
+      "number": 40,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "John.16.8",
+        "label": "John 16:8"
+      },
+      "word_count": 6225,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-holy-spirit-convincing-the-world-of-sin-righteousness-and-judgment/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-holy-spirit-convincing-the-world-of-sin-righteousness-and-judgment"
+    },
+    {
+      "id": 4788,
+      "title": "Saul's Conversion",
+      "subtitle": "Acts 9:22",
+      "kind": "sermon",
+      "number": 41,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Acts.9.22",
+        "label": "Acts 9:22"
+      },
+      "word_count": 7039,
+      "url": "https://thesermonarchive.org/sermons/whitefield/sauls-conversion/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/sauls-conversion"
+    },
+    {
+      "id": 4789,
+      "title": "Marks of Having Received the Holy Ghost",
+      "subtitle": "Acts 19:2",
+      "kind": "sermon",
+      "number": 42,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Acts.19.2",
+        "label": "Acts 19:2"
+      },
+      "word_count": 4818,
+      "url": "https://thesermonarchive.org/sermons/whitefield/marks-of-having-received-the-holy-ghost/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/marks-of-having-received-the-holy-ghost"
+    },
+    {
+      "id": 4790,
+      "title": "The Almost Christian",
+      "subtitle": "Acts 26:28",
+      "kind": "sermon",
+      "number": 43,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Acts.26.28",
+        "label": "Acts 26:28"
+      },
+      "word_count": 4875,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-almost-christian/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-almost-christian"
+    },
+    {
+      "id": 4791,
+      "title": "Christ, the Believer's Wisdom, Righteousness, Sanctification and Redemption",
+      "subtitle": null,
+      "kind": "sermon",
+      "number": 44,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": null,
+      "word_count": 6314,
+      "url": "https://thesermonarchive.org/sermons/whitefield/christ-the-believers-wisdom-righteousness-sanctification-and-redemption/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/christ-the-believers-wisdom-righteousness-sanctification-and-redemption"
+    },
+    {
+      "id": 4792,
+      "title": "The Knowledge of Jesus Christ the Best Knowledge",
+      "subtitle": null,
+      "kind": "sermon",
+      "number": 45,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": null,
+      "word_count": 3518,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-knowledge-of-jesus-christ-the-best-knowledge/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-knowledge-of-jesus-christ-the-best-knowledge"
+    },
+    {
+      "id": 4793,
+      "title": "Of Justification by Christ",
+      "subtitle": null,
+      "kind": "sermon",
+      "number": 46,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": null,
+      "word_count": 4295,
+      "url": "https://thesermonarchive.org/sermons/whitefield/of-justification-by-christ/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/of-justification-by-christ"
+    },
+    {
+      "id": 4794,
+      "title": "The Great Duty of Charity Recommended",
+      "subtitle": "1 Corinthians 13:8",
+      "kind": "sermon",
+      "number": 47,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "1Cor.13.8",
+        "label": "1 Corinthians 13:8"
+      },
+      "word_count": 4654,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-great-duty-of-charity-recommended/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-great-duty-of-charity-recommended"
+    },
+    {
+      "id": 4795,
+      "title": "Satan's Devices",
+      "subtitle": null,
+      "kind": "sermon",
+      "number": 48,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": null,
+      "word_count": 5132,
+      "url": "https://thesermonarchive.org/sermons/whitefield/satans-devices/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/satans-devices"
+    },
+    {
+      "id": 4796,
+      "title": "On Regeneration",
+      "subtitle": null,
+      "kind": "sermon",
+      "number": 49,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": null,
+      "word_count": 4969,
+      "url": "https://thesermonarchive.org/sermons/whitefield/on-regeneration/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/on-regeneration"
+    },
+    {
+      "id": 4797,
+      "title": "Christians, Temples of the Living God",
+      "subtitle": "64:4",
+      "kind": "sermon",
+      "number": 50,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Isa.64.4",
+        "label": "Isaiah 64:4"
+      },
+      "word_count": 4956,
+      "url": "https://thesermonarchive.org/sermons/whitefield/christians-temples-of-the-living-god/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/christians-temples-of-the-living-god"
+    },
+    {
+      "id": 4798,
+      "title": "Christ the Only Preservative Against a Reprobate Spirit",
+      "subtitle": null,
+      "kind": "sermon",
+      "number": 51,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": null,
+      "word_count": 5144,
+      "url": "https://thesermonarchive.org/sermons/whitefield/christ-the-only-preservative-against-a-reprobate-spirit/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/christ-the-only-preservative-against-a-reprobate-spirit"
+    },
+    {
+      "id": 4799,
+      "title": "The Heinous Sin of Drunkenness",
+      "subtitle": "Ephesians 5:18",
+      "kind": "sermon",
+      "number": 52,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Eph.5.18",
+        "label": "Ephesians 5:18"
+      },
+      "word_count": 4620,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-heinous-sin-of-drunkenness/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-heinous-sin-of-drunkenness"
+    },
+    {
+      "id": 4800,
+      "title": "The Power of Christ's Resurrection",
+      "subtitle": "Philippians 3:10",
+      "kind": "sermon",
+      "number": 53,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Phil.3.10",
+        "label": "Philippians 3:10"
+      },
+      "word_count": 3985,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-power-of-christs-resurrection/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-power-of-christs-resurrection"
+    },
+    {
+      "id": 4801,
+      "title": "Intercession Every Christian's Duty",
+      "subtitle": null,
+      "kind": "sermon",
+      "number": 54,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": null,
+      "word_count": 4258,
+      "url": "https://thesermonarchive.org/sermons/whitefield/intercession-every-christians-duty/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/intercession-every-christians-duty"
+    },
+    {
+      "id": 4802,
+      "title": "Persecution Every Christian's Lot",
+      "subtitle": null,
+      "kind": "sermon",
+      "number": 55,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": null,
+      "word_count": 5691,
+      "url": "https://thesermonarchive.org/sermons/whitefield/persecution-every-christians-lot/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/persecution-every-christians-lot"
+    },
+    {
+      "id": 4803,
+      "title": "An Exhortation to the People of God Not to Be Discouraged in Their Way, by the Scoffs and Contempt of Wicked Men",
+      "subtitle": "Hebrews 4:9",
+      "kind": "sermon",
+      "number": 56,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Heb.4.9",
+        "label": "Hebrews 4:9"
+      },
+      "word_count": 2176,
+      "url": "https://thesermonarchive.org/sermons/whitefield/an-exhortation-to-the-people-of-god-not-to-be-discouraged-in-their-way-by-the-sc/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/an-exhortation-to-the-people-of-god-not-to-be-discouraged-in-their-way-by-the-sc"
+    },
+    {
+      "id": 9363,
+      "title": "Peter’s Denial of his Lord",
+      "subtitle": null,
+      "kind": "sermon",
+      "number": 58,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "The Works of the Reverend George Whitefield, Volume 6: Sermons",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Matt.26.75",
+        "label": "Matthew 26:75"
+      },
+      "word_count": 6558,
+      "url": "https://thesermonarchive.org/sermons/whitefield/peters-denial-of-his-lord/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/peters-denial-of-his-lord"
+    },
+    {
+      "id": 4805,
+      "title": "The Method of Grace",
+      "subtitle": "Jeremiah 6:14",
+      "kind": "sermon",
+      "number": 58,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "Jer.6.14",
+        "label": "Jeremiah 6:14"
+      },
+      "word_count": 7347,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-method-of-grace/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-method-of-grace"
+    },
+    {
+      "id": 9364,
+      "title": "The true Way of beholding the Lamb of God",
+      "subtitle": null,
+      "kind": "sermon",
+      "number": 59,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "The Works of the Reverend George Whitefield, Volume 6: Sermons",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "John.1.35",
+        "label": "John 1:35"
+      },
+      "word_count": 7271,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-true-way-of-beholding-the-lamb-of-god/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-true-way-of-beholding-the-lamb-of-god"
+    },
+    {
+      "id": 4806,
+      "title": "The Good Shepherd: A Farewell Sermon",
+      "subtitle": "John 10:27–28",
+      "kind": "sermon",
+      "number": 59,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": null,
+      "text_ref": {
+        "osis": "John.10.27-John.10.28",
+        "label": "John 10:27–28"
+      },
+      "word_count": 5877,
+      "url": "https://thesermonarchive.org/sermons/whitefield/the-good-shepherd-a-farewell-sermon/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-good-shepherd-a-farewell-sermon"
+    },
+    {
+      "id": 4753,
+      "title": "Britain's Mercies, and Britain's Duty Preached at Philadelphia, on Sunday, August 14, 1746 and Occasioned by the Suppression of the Late Unnatural Rebellion",
+      "subtitle": "Ps. 55:45",
+      "kind": "sermon",
+      "number": 55,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": "1746-08-14",
+      "text_ref": {
+        "osis": "Ps.55.45",
+        "label": "Psalms 55:45"
+      },
+      "word_count": 5676,
+      "url": "https://thesermonarchive.org/sermons/whitefield/britains-mercies-and-britains-duty-preached-at-philadelphia-on-sunday-august-14/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/britains-mercies-and-britains-duty-preached-at-philadelphia-on-sunday-august-14"
+    },
+    {
+      "id": 9362,
+      "title": "Sermon 57 (Zechariah iv. 10)",
+      "subtitle": null,
+      "kind": "sermon",
+      "number": 57,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "The Works of the Reverend George Whitefield, Volume 6: Sermons",
+      "preached_on": "1770-01-28",
+      "text_ref": {
+        "osis": "Zech.4.10",
+        "label": "Zechariah 4:10"
+      },
+      "word_count": 6780,
+      "url": "https://thesermonarchive.org/sermons/whitefield/sermon-57-zechariah-iv-10/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/sermon-57-zechariah-iv-10"
+    },
+    {
+      "id": 4804,
+      "title": "Preached Before the Governor, and Council, and the House of Assembly, in Georgia, on January 28, 1770",
+      "subtitle": "Zech. 4:10",
+      "kind": "sermon",
+      "number": 57,
+      "preacher": {
+        "slug": "whitefield",
+        "name": "George Whitefield"
+      },
+      "collection": "Selected Sermons of George Whitefield",
+      "preached_on": "1770-01-28",
+      "text_ref": {
+        "osis": "Zech.4.10",
+        "label": "Zechariah 4:10"
+      },
+      "word_count": 6762,
+      "url": "https://thesermonarchive.org/sermons/whitefield/preached-before-the-governor-and-council-and-the-house-of-assembly-in-georgia-on/",
+      "api": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/preached-before-the-governor-and-council-and-the-house-of-assembly-in-georgia-on"
+    }
+  ]
+}

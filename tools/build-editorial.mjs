@@ -7,4 +7,5 @@ for(const [path,content] of Object.entries(buildFiles(d))){
  await mkdir(new URL(".",url),{recursive:true});
  await writeFile(url,content);
 }
+await import("./build-classic-sermons.mjs");
 console.log("Editorial pages built. Existing walk and journey untouched.");

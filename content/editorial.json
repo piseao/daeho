@@ -25,6 +25,10 @@
         "url": "/stories/"
       },
       {
+        "label": "고전 설교",
+        "url": "/classic-sermons/"
+      },
+      {
         "label": "프로젝트",
         "url": "/projects/"
       },
