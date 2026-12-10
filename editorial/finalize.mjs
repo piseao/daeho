@@ -5,9 +5,10 @@ const json=v=>JSON.stringify(v).replace(/</g,'\\u003c');
 export function finalizePage(content,path,d){
  if(typeof content!=='string')return content;
  const url=ORIGIN+'/'+(path==='index.html'?'':path.replace(/index\.html$/,''));
+ const language=path.startsWith('classic-sermons/')&&path.endsWith('/original/index.html')?'en':'ko-KR';
  const title=content.match(/<title>(.*?)<\/title>/)?.[1];
  const name=title?.replace(/ \| (?:SO DO NOT FEAR|So Do Not Fear)$/,'');
- const graph=[{'@type':'Organization','@id':ORIGIN+'/#organization',name:d.settings.name,url:ORIGIN+'/',description:d.settings.description,sameAs:[d.settings.youtube,d.settings.instagram].filter(Boolean)}, {'@type':'WebSite','@id':ORIGIN+'/#website',url:ORIGIN+'/',name:d.settings.name,publisher:{'@id':ORIGIN+'/#organization'},inLanguage:'ko-KR'}, {'@type':'WebPage','@id':url+'#webpage',url,name,isPartOf:{'@id':ORIGIN+'/#website'},about:{'@id':ORIGIN+'/#organization'},inLanguage:'ko-KR'}];
+ const graph=[{'@type':'Organization','@id':ORIGIN+'/#organization',name:d.settings.name,url:ORIGIN+'/',description:d.settings.description,sameAs:[d.settings.youtube,d.settings.instagram].filter(Boolean)}, {'@type':'WebSite','@id':ORIGIN+'/#website',url:ORIGIN+'/',name:d.settings.name,publisher:{'@id':ORIGIN+'/#organization'},inLanguage:'ko-KR'}, {'@type':'WebPage','@id':url+'#webpage',url,name,isPartOf:{'@id':ORIGIN+'/#website'},about:{'@id':ORIGIN+'/#organization'},inLanguage:language}];
  if(path!=='index.html')graph.push({'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'SO DO NOT FEAR',item:ORIGIN+'/'},...(path.startsWith('stories/')&&path!=='stories/index.html'?[{'@type':'ListItem',position:2,name:'칼럼',item:ORIGIN+'/stories/'},{'@type':'ListItem',position:3,name,item:url}]:[{'@type':'ListItem',position:2,name,item:url}])]});
  if(path==='digital-mission/index.html'){
   const termId=url+'#digital-mission';

@@ -1,17 +1,31 @@
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { shell } from '../editorial/render.mjs';
-import { classicArticle } from '../editorial/classic-sermons.mjs';
+import { classicArticle, originalArticle } from '../editorial/classic-sermons.mjs';
+import { originalSermonPath } from '../editorial/classic-sermon-library.mjs';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 import { classicSermons } from '../editorial/classic-sermon-catalog.mjs';
 import { finalizePage } from '../editorial/finalize.mjs';
 const root=new URL('../',import.meta.url);
 const data=JSON.parse(await readFile(new URL('content/editorial.json',root),'utf8'));
-for(const sermon of classicSermons.filter(s=>s.status==='ai-translated')){
+const sanitized=JSON.parse(execFileSync('python3',[fileURLToPath(new URL('tools/classic-source-html.py',root))],{encoding:'utf8',maxBuffer:32*1024*1024}));
+let originals=0,translations=0;
+for(const sermon of classicSermons){
  const directory=new URL('content/classic-sermons/whitefield/',root);
- const {translation}=await import(new URL(`${sermon.slug}.ko.mjs`,directory));
  const original=JSON.parse(await readFile(new URL(`originals/${sermon.slug}.json`,directory),'utf8'));
  if(original.id!==sermon.sourceId||original.title!==sermon.originalTitle)throw new Error('Original source identity mismatch');
+ const rendered=sanitized[sermon.slug];
+ if(!rendered?.html||rendered.sourceId!==sermon.sourceId)throw new Error('Sanitized source identity mismatch');
+ const originalPath=originalSermonPath(sermon).slice(1)+'index.html';
+ const originalTarget=new URL(originalPath,root);await mkdir(new URL('.',originalTarget),{recursive:true});
+ await writeFile(originalTarget,finalizePage(originalArticle(data,sermon,original,rendered.html,shell),originalPath,data));
+ originals++;
+ if(sermon.status!=='ai-translated')continue;
+ const {translation}=await import(new URL(`${sermon.slug}.ko.mjs`,directory));
  const path=`classic-sermons/whitefield/${sermon.slug}/index.html`;
  const target=new URL(path,root);await mkdir(new URL('.',target),{recursive:true});
- await writeFile(target,finalizePage(classicArticle(data,translation,original,shell),path,data));
- console.log('Built Korean full text:',path);
+ const translatedPage=classicArticle(data,translation,original,shell).replace('<nav class="classic-toc"',`<p><a class="classic-read" lang="en" href="${originalSermonPath(sermon)}">Read the complete English original →</a></p><nav class="classic-toc"`);
+ await writeFile(target,finalizePage(translatedPage,path,data));
+ translations++;
 }
+console.log(`Built ${originals} full English sermons and preserved ${translations} Korean translations.`);

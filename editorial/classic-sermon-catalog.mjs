@@ -12,7 +12,7 @@ export const classicSermons = [
       "osis": "Gen.3.15",
       "label": "Genesis 3:15"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "walking-with-god",
@@ -26,7 +26,7 @@ export const classicSermons = [
       "osis": "Gen.5.24",
       "label": "Genesis 5:24"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "abrahams-offering-up-his-son-isaac",
@@ -40,7 +40,7 @@ export const classicSermons = [
       "osis": "Gen.22.1-Gen.22.2",
       "label": "Genesis 22:1–2"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-great-duty-of-family-religion",
@@ -54,7 +54,7 @@ export const classicSermons = [
       "osis": "Josh.24.15",
       "label": "Joshua 24:15"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "thankfulness-for-mercies-received-a-necessary-duty",
@@ -68,7 +68,7 @@ export const classicSermons = [
       "osis": "Rev.5.12",
       "label": "Revelation 5:12"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-necessity-and-benefits-of-religious-society",
@@ -82,7 +82,7 @@ export const classicSermons = [
       "osis": "Eccl.4.9-Eccl.4.12",
       "label": "Ecclesiastes 4:9–12"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-folly-and-danger-of-being-not-righteous-enough",
@@ -96,7 +96,7 @@ export const classicSermons = [
       "osis": "Eccl.7.16",
       "label": "Ecclesiastes 7:16"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "a-preservative-against-unsettled-notions-and-want-of-principles-in-regard-to-rig",
@@ -110,7 +110,7 @@ export const classicSermons = [
       "osis": "Eccl.7.16",
       "label": "Ecclesiastes 7:16"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-benefits-of-an-early-piety",
@@ -121,7 +121,7 @@ export const classicSermons = [
     "apiUrl": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-benefits-of-an-early-piety",
     "wordCount": 4288,
     "sourceRef": null,
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "christ-the-believers-husband",
@@ -135,7 +135,7 @@ export const classicSermons = [
       "osis": "Isa.54.5",
       "label": "Isaiah 54:5"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-potter-and-the-clay",
@@ -149,7 +149,7 @@ export const classicSermons = [
       "osis": "Jer.18.1-Jer.18.6",
       "label": "Jeremiah 18:1–6"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "christ-the-best-husband-or-an-earnest-invitation-to-young-women-to-come-and-see",
@@ -163,7 +163,7 @@ export const classicSermons = [
       "osis": "Ps.14.10-Ps.14.11",
       "label": "Psalms 14:10–11"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-lord-our-righteousness",
@@ -177,7 +177,7 @@ export const classicSermons = [
       "osis": "Jer.23.6",
       "label": "Jeremiah 23:6"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-righteousness-of-christ-an-everlasting-righteousness",
@@ -191,7 +191,7 @@ export const classicSermons = [
       "osis": "Dan.9.24",
       "label": "Daniel 9:24"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-observation-of-the-birth-of-christ-the-duty-of-all-christians-or-the-true-wa",
@@ -205,7 +205,7 @@ export const classicSermons = [
       "osis": "Matt.1.21",
       "label": "Matthew 1:21"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-temptation-of-christ",
@@ -219,7 +219,7 @@ export const classicSermons = [
       "osis": "Matt.4.1-Matt.4.11",
       "label": "Matthew 4:1–11"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-heinous-sin-of-profane-cursing-and-swearing",
@@ -233,7 +233,7 @@ export const classicSermons = [
       "osis": "Matt.5.34",
       "label": "Matthew 5:34"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "christ-the-support-of-the-tempted",
@@ -247,7 +247,7 @@ export const classicSermons = [
       "osis": "Matt.6.13",
       "label": "Matthew 6:13"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "worldly-business-no-plea-for-the-neglect-of-religion",
@@ -261,7 +261,7 @@ export const classicSermons = [
       "osis": "Matt.8.22",
       "label": "Matthew 8:22"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "christ-the-only-rest-for-the-weary-and-heavy-laden",
@@ -275,7 +275,7 @@ export const classicSermons = [
       "osis": "Matt.11.28",
       "label": "Matthew 11:28"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-folly-and-danger-of-parting-with-christ-for-the-pleasures-and-profits-of-lif",
@@ -289,7 +289,7 @@ export const classicSermons = [
       "osis": "Matt.8.23-Matt.8.34",
       "label": "Matthew 8:23–34"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "marks-of-a-true-conversion",
@@ -303,7 +303,7 @@ export const classicSermons = [
       "osis": "Matt.18.3",
       "label": "Matthew 18:3"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "what-think-ye-of-christ",
@@ -317,7 +317,7 @@ export const classicSermons = [
       "osis": "Matt.22.42",
       "label": "Matthew 22:42"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-wise-and-foolish-virgins",
@@ -331,7 +331,7 @@ export const classicSermons = [
       "osis": "Matt.25.13",
       "label": "Matthew 25:13"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-eternity-of-hell-torments",
@@ -345,7 +345,7 @@ export const classicSermons = [
       "osis": "Matt.25.46",
       "label": "Matthew 25:46"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "blind-bartimeus",
@@ -359,7 +359,7 @@ export const classicSermons = [
       "osis": "Mark.10.52",
       "label": "Mark 10:52"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "directions-how-to-hear-sermons",
@@ -373,7 +373,7 @@ export const classicSermons = [
       "osis": "Luke.8.18",
       "label": "Luke 8:18"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-extent-and-reasonableness-of-self-denial",
@@ -387,7 +387,7 @@ export const classicSermons = [
       "osis": "Luke.9.23",
       "label": "Luke 9:23"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "christs-transfiguration",
@@ -401,7 +401,7 @@ export const classicSermons = [
       "osis": "Luke.9.28-Luke.9.36",
       "label": "Luke 9:28–36"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-care-of-the-soul-urged-as-the-one-thing-needful",
@@ -415,7 +415,7 @@ export const classicSermons = [
       "osis": "Luke.10.42",
       "label": "Luke 10:42"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "a-penitent-heart-the-best-new-years-gift",
@@ -429,7 +429,7 @@ export const classicSermons = [
       "osis": "Luke.13.3",
       "label": "Luke 13:3"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-gospel-supper",
@@ -443,7 +443,7 @@ export const classicSermons = [
       "osis": "Luke.14.22-Luke.14.24",
       "label": "Luke 14:22–24"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-pharisee-and-publican",
@@ -457,7 +457,7 @@ export const classicSermons = [
       "osis": "Luke.18.14",
       "label": "Luke 18:14"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-conversion-of-zaccheus",
@@ -471,7 +471,7 @@ export const classicSermons = [
       "osis": "Luke.19.9-Luke.19.10",
       "label": "Luke 19:9–10"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-marriage-of-cana",
@@ -485,7 +485,7 @@ export const classicSermons = [
       "osis": "John.2.11",
       "label": "John 2:11"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-duty-of-searching-the-scriptures",
@@ -499,7 +499,7 @@ export const classicSermons = [
       "osis": "John.5.39",
       "label": "John 5:39"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-indwelling-of-the-spirit-the-common-privilege-of-all-believers",
@@ -513,7 +513,7 @@ export const classicSermons = [
       "osis": "John.7.37-John.7.39",
       "label": "John 7:37–39"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-resurrection-of-lazarus",
@@ -527,7 +527,7 @@ export const classicSermons = [
       "osis": "John.11.43-John.11.44",
       "label": "John 11:43–44"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-holy-spirit-convincing-the-world-of-sin-righteousness-and-judgment",
@@ -541,7 +541,7 @@ export const classicSermons = [
       "osis": "John.16.8",
       "label": "John 16:8"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "sauls-conversion",
@@ -555,7 +555,7 @@ export const classicSermons = [
       "osis": "Acts.9.22",
       "label": "Acts 9:22"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "marks-of-having-received-the-holy-ghost",
@@ -569,7 +569,7 @@ export const classicSermons = [
       "osis": "Acts.19.2",
       "label": "Acts 19:2"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-almost-christian",
@@ -583,7 +583,7 @@ export const classicSermons = [
       "osis": "Acts.26.28",
       "label": "Acts 26:28"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "christ-the-believers-wisdom-righteousness-sanctification-and-redemption",
@@ -594,7 +594,7 @@ export const classicSermons = [
     "apiUrl": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/christ-the-believers-wisdom-righteousness-sanctification-and-redemption",
     "wordCount": 6314,
     "sourceRef": null,
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-knowledge-of-jesus-christ-the-best-knowledge",
@@ -605,7 +605,7 @@ export const classicSermons = [
     "apiUrl": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/the-knowledge-of-jesus-christ-the-best-knowledge",
     "wordCount": 3518,
     "sourceRef": null,
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "of-justification-by-christ",
@@ -616,7 +616,7 @@ export const classicSermons = [
     "apiUrl": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/of-justification-by-christ",
     "wordCount": 4295,
     "sourceRef": null,
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-great-duty-of-charity-recommended",
@@ -630,7 +630,7 @@ export const classicSermons = [
       "osis": "1Cor.13.8",
       "label": "1 Corinthians 13:8"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "satans-devices",
@@ -641,7 +641,7 @@ export const classicSermons = [
     "apiUrl": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/satans-devices",
     "wordCount": 5132,
     "sourceRef": null,
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "on-regeneration",
@@ -652,7 +652,7 @@ export const classicSermons = [
     "apiUrl": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/on-regeneration",
     "wordCount": 4969,
     "sourceRef": null,
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "christians-temples-of-the-living-god",
@@ -666,7 +666,7 @@ export const classicSermons = [
       "osis": "Isa.64.4",
       "label": "Isaiah 64:4"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "christ-the-only-preservative-against-a-reprobate-spirit",
@@ -677,7 +677,7 @@ export const classicSermons = [
     "apiUrl": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/christ-the-only-preservative-against-a-reprobate-spirit",
     "wordCount": 5144,
     "sourceRef": null,
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-heinous-sin-of-drunkenness",
@@ -691,7 +691,7 @@ export const classicSermons = [
       "osis": "Eph.5.18",
       "label": "Ephesians 5:18"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-power-of-christs-resurrection",
@@ -705,7 +705,7 @@ export const classicSermons = [
       "osis": "Phil.3.10",
       "label": "Philippians 3:10"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "intercession-every-christians-duty",
@@ -716,7 +716,7 @@ export const classicSermons = [
     "apiUrl": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/intercession-every-christians-duty",
     "wordCount": 4258,
     "sourceRef": null,
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "persecution-every-christians-lot",
@@ -727,7 +727,7 @@ export const classicSermons = [
     "apiUrl": "https://thesermonarchive.org/wp-json/tsa/v1/sermons/whitefield/persecution-every-christians-lot",
     "wordCount": 5691,
     "sourceRef": null,
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "an-exhortation-to-the-people-of-god-not-to-be-discouraged-in-their-way-by-the-sc",
@@ -741,7 +741,7 @@ export const classicSermons = [
       "osis": "Heb.4.9",
       "label": "Hebrews 4:9"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "peters-denial-of-his-lord",
@@ -755,7 +755,7 @@ export const classicSermons = [
       "osis": "Matt.26.75",
       "label": "Matthew 26:75"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-method-of-grace",
@@ -783,7 +783,7 @@ export const classicSermons = [
       "osis": "John.1.35",
       "label": "John 1:35"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "the-good-shepherd-a-farewell-sermon",
@@ -797,7 +797,7 @@ export const classicSermons = [
       "osis": "John.10.27-John.10.28",
       "label": "John 10:27–28"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "britains-mercies-and-britains-duty-preached-at-philadelphia-on-sunday-august-14",
@@ -811,7 +811,7 @@ export const classicSermons = [
       "osis": "Ps.55.45",
       "label": "Psalms 55:45"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "sermon-57-zechariah-iv-10",
@@ -825,7 +825,7 @@ export const classicSermons = [
       "osis": "Zech.4.10",
       "label": "Zechariah 4:10"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   },
   {
     "slug": "preached-before-the-governor-and-council-and-the-house-of-assembly-in-georgia-on",
@@ -839,6 +839,6 @@ export const classicSermons = [
       "osis": "Zech.4.10",
       "label": "Zechariah 4:10"
     },
-    "status": "awaiting-translation"
+    "status": "original-published"
   }
 ];

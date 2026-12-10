@@ -14,5 +14,5 @@ if(tools){
  apply();
  for(const button of tools.querySelectorAll('[data-font]'))button.addEventListener('click',()=>{size=Math.max(16,Math.min(26,size+Number(button.dataset.font)));apply();try{localStorage.setItem('sdnf-classic-font',String(size));}catch{}});
  const toggle=document.querySelector('#classic-source-toggle');
- toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-pressed')!=='true';for(const source of document.querySelectorAll('.classic-source'))source.open=open;toggle.setAttribute('aria-pressed',String(open));toggle.textContent=open?'영어 원문 모두 접기':'영어 원문 모두 펼치기';});
+ if(toggle)toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-pressed')!=='true';for(const source of document.querySelectorAll('.classic-source'))source.open=open;toggle.setAttribute('aria-pressed',String(open));toggle.textContent=open?'영어 원문 모두 접기':'영어 원문 모두 펼치기';});
 }
