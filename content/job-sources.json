@@ -2,6 +2,60 @@
   "version": 1,
   "sources": [
     {
+      "id": "baekseok-graduate",
+      "name": "백석대학교 대학원 · 사역자 청빙",
+      "home": "https://sso.bu.ac.kr/",
+      "board": "https://sso.bu.ac.kr/bbs/graduateschool/1110/53903/artclView.do",
+      "adapter": "rss",
+      "feed": "",
+      "enabled": false,
+      "maxItems": 50,
+      "intervalSeconds": 2,
+      "policy": {
+        "mode": "pending",
+        "evidence": "공식 사역자 청빙 게시 안내를 검색으로 확인했습니다. 교목실 검토 후 월·수·금 게시하며 한 달 뒤 재게시할 수 있습니다. 연결 주소는 안내문이며 공고 목록 주소가 아닙니다.",
+        "url": "https://sso.bu.ac.kr/bbs/graduateschool/1110/53903/artclView.do",
+        "checkedAt": "2026-12-12"
+      },
+      "unresolved": "공고 목록 주소·공식 피드/API·접근 및 재이용 조건 미확인. 게시 안내는 자동 수집 허가가 아닙니다."
+    },
+    {
+      "id": "hapdong-seminary",
+      "name": "합동신학대학원대학교 · 교역자초빙",
+      "home": "https://www.hapdong.ac.kr/",
+      "board": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03",
+      "adapter": "rss",
+      "feed": "",
+      "enabled": false,
+      "maxItems": 50,
+      "intervalSeconds": 2,
+      "policy": {
+        "mode": "pending",
+        "evidence": "교역자초빙 게시판 주소를 확인했으나 조사 도구의 직접 열람은 403 페이지로 연결되었습니다. 학교 출처이며 합신 총회 출처와 구분합니다.",
+        "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03",
+        "checkedAt": "2026-12-12"
+      },
+      "unresolved": "정상 공개 열람과 이용 조건·공식 제공 경로 미확인. 접근 제한을 우회하지 않으며 자동 수집은 비활성화합니다."
+    },
+    {
+      "id": "sungkyul-university",
+      "name": "성결대학교 · 청빙 출처 조사",
+      "home": "https://www.sungkyul.ac.kr/",
+      "board": "https://www.sungkyul.ac.kr/",
+      "adapter": "rss",
+      "feed": "",
+      "enabled": false,
+      "maxItems": 50,
+      "intervalSeconds": 2,
+      "policy": {
+        "mode": "pending",
+        "evidence": "공식 홈페이지는 확인했으나 청빙 전용 게시판은 찾지 못했습니다. 연결은 학교 홈페이지이며 기성 총회 구인 게시판과 별도 출처입니다.",
+        "url": "https://www.sungkyul.ac.kr/",
+        "checkedAt": "2026-12-12"
+      },
+      "unresolved": "청빙 게시판의 존재·주소, 공개 열람, 이용 조건 및 API 모두 미확인입니다."
+    },
+    {
       "id": "uhs-theology",
       "name": "협성대학교 웨슬리신학대학원 · 교역자청빙",
       "home": "https://www.uhs.ac.kr/",
